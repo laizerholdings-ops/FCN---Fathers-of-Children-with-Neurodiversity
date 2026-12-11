@@ -1,0 +1,2278 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FCN – Fathers of Children with Neurodiversity | South Africa</title>
+    <meta name="description" content="Advocating for, supporting and empowering the neurodiverse community through education, inclusion, resources, opportunities and a supportive community of fathers and families in South Africa and globally.">
+    <meta name="keywords" content="FCN, Fathers of Children with Neurodiversity, Neurodiversity South Africa, Autism Support South Africa, Neurodiverse Community, NPO 318-731, Inclusive Education">
+    <meta name="author" content="FCN – Fathers of Children with Neurodiversity">
+    
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://fcn.appjuice.co.za/">
+    <meta property="og:title" content="FCN – Fathers United. Families Empowered. Neurodiversity Celebrated.">
+    <meta property="og:description" content="South African-focused support and empowerment organisation dedicated to uplifting the neurodiverse community, fathers, and families.">
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for clean iconography -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        fcn: {
+                            navy: '#0B1D3A',
+                            navyLight: '#132C54',
+                            navyDark: '#061124',
+                            green: '#16A34A',
+                            greenBright: '#22C55E',
+                            red: '#DC2626',
+                            orange: '#F97316',
+                            yellow: '#EAB308',
+                            grey: '#F4F6F9',
+                            slate: '#475569'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Core Brand Typography & Base Rules */
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #0B1D3A;
+            background-color: #FFFFFF;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4, .font-display {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        /* Signature Hexagonal Clip Path & Mosaic Styling */
+        .hex-clip {
+            clip-path: polygon(50% 0%, 95% 25%, 95% 75%, 50% 100%, 5% 75%, 5% 25%);
+        }
+
+        /* Subtle Hexagonal Background Pattern */
+        .bg-hex-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='104' viewBox='0 0 60 104' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l25.98 15v30L30 60 4.02 45V15zM30 104l25.98-15V59L30 44 4.02 59v30z' fill='none' stroke='%230B1D3A' stroke-opacity='0.04' stroke-width='1.5'/%3E%3C/svg%3E");
+        }
+
+        .bg-hex-pattern-dark {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='104' viewBox='0 0 60 104' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l25.98 15v30L30 60 4.02 45V15zM30 104l25.98-15V59L30 44 4.02 59v30z' fill='none' stroke='%23FFFFFF' stroke-opacity='0.06' stroke-width='1.5'/%3E%3C/svg%3E");
+        }
+
+        /* Floating Mosaic Animations (Respects prefers-reduced-motion) */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-14px) rotate(4deg); }
+        }
+        @keyframes floatReverse {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(12px) rotate(-4deg); }
+        }
+        @keyframes pulseGlow {
+            0%, 100% { opacity: 0.85; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.04); }
+        }
+
+        .animate-hex-1 { animation: floatSlow 7s ease-in-out infinite; }
+        .animate-hex-2 { animation: floatReverse 9s ease-in-out infinite; }
+        .animate-hex-3 { animation: pulseGlow 6s ease-in-out infinite; }
+
+        /* Scroll Reveal Utility */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Hero Ken Burns Motion */
+        @keyframes kenBurns {
+            0% { transform: scale(1) translate(0, 0); }
+            50% { transform: scale(1.08) translate(-1%, -1%); }
+            100% { transform: scale(1) translate(0, 0); }
+        }
+        .hero-motion-bg {
+            animation: kenBurns 24s ease-in-out infinite;
+        }
+
+        /* Reduced Motion Accessibility */
+        @media (prefers-reduced-motion: reduce) {
+            .animate-hex-1, .animate-hex-2, .animate-hex-3, .hero-motion-bg {
+                animation: none !important;
+            }
+            .reveal {
+                opacity: 1 !important;
+                transform: none !important;
+                transition: none !important;
+            }
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F4F6F9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #0B1D3A;
+            border-radius: 5px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #16A34A;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-fcn-yellow selection:text-fcn-navy">
+
+    <!-- Top Multi-Colour Mosaic Accent Bar -->
+    <div class="w-full h-1.5 flex">
+        <div class="w-1/5 bg-fcn-navy"></div>
+        <div class="w-1/5 bg-fcn-greenBright"></div>
+        <div class="w-1/5 bg-fcn-red"></div>
+        <div class="w-1/5 bg-fcn-orange"></div>
+        <div class="w-1/5 bg-fcn-yellow"></div>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <header id="navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Official FCN Brand Logo with Hexagonal Mosaic -->
+                <a href="#home" class="flex items-center gap-3 group focus:outline-none" aria-label="FCN Home">
+                    <div class="relative w-12 h-12 flex items-center justify-center">
+                        <!-- Colourful Hexagonal Mosaic Emblem -->
+                        <svg viewBox="0 0 100 100" class="w-12 h-12 drop-shadow-sm transition-transform duration-300 group-hover:scale-105">
+                            <!-- Top Left Green Hex -->
+                            <polygon points="35,8 50,17 50,34 35,43 20,34 20,17" fill="#22C55E"/>
+                            <!-- Top Right Yellow Hex -->
+                            <polygon points="65,8 80,17 80,34 65,43 50,34 50,17" fill="#EAB308"/>
+                            <!-- Middle Left Orange Hex -->
+                            <polygon points="20,34 35,43 35,60 20,69 5,60 5,43" fill="#F97316"/>
+                            <!-- Center Deep Navy Hex -->
+                            <polygon points="50,34 65,43 65,60 50,69 35,60 35,43" fill="#0B1D3A"/>
+                            <!-- Middle Right Red Hex -->
+                            <polygon points="80,34 95,43 95,60 80,69 65,60 65,43" fill="#DC2626"/>
+                            <!-- Bottom Left Navy Hex -->
+                            <polygon points="35,60 50,69 50,86 35,95 20,86 20,69" fill="#0B1D3A"/>
+                            <!-- Bottom Right Green Hex -->
+                            <polygon points="65,60 80,69 80,86 65,95 50,86 50,69" fill="#16A34A"/>
+                            <!-- Center White Heart/Unity Dot -->
+                            <circle cx="50" cy="51.5" r="6" fill="#FFFFFF"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-display font-extrabold text-2xl tracking-tight text-fcn-navy leading-none">FCN</span>
+                        <span class="text-[10px] sm:text-xs font-semibold tracking-wider text-slate-600 uppercase mt-0.5">Fathers of Children with Neurodiversity</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden xl:flex items-center space-x-6 text-sm font-semibold text-fcn-navy" aria-label="Main Navigation">
+                    <a href="#home" class="hover:text-fcn-green transition-colors py-2">Home</a>
+                    <a href="#about" class="hover:text-fcn-green transition-colors py-2">About FCN</a>
+                    <a href="#mission" class="hover:text-fcn-green transition-colors py-2">Our Mission</a>
+                    <a href="#work" class="hover:text-fcn-green transition-colors py-2">Our Work</a>
+                    <a href="#partners" class="hover:text-fcn-green transition-colors py-2">Partners</a>
+                    <a href="#impact" class="hover:text-fcn-green transition-colors py-2">Our Impact</a>
+                    <a href="#stories" class="hover:text-fcn-green transition-colors py-2">Stories</a>
+                    <a href="#donate" class="hover:text-fcn-green transition-colors py-2">Donate</a>
+                    <a href="#contact" class="hover:text-fcn-green transition-colors py-2">Contact</a>
+                </nav>
+
+                <!-- Desktop Actions -->
+                <div class="hidden md:flex items-center gap-3">
+                    <button onclick="toggleManageModal()" title="FCN Content & Media Manager" class="p-2.5 text-slate-500 hover:text-fcn-navy hover:bg-fcn-grey rounded-lg transition-colors text-xs font-medium flex items-center gap-1.5 border border-slate-200">
+                        <i class="fa-solid fa-sliders"></i>
+                        <span class="hidden lg:inline">Manage Content</span>
+                    </button>
+                    <a href="#donate" class="bg-fcn-red hover:bg-red-700 text-white font-display font-bold text-sm px-6 py-3 rounded-xl shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5 flex items-center gap-2">
+                        <i class="fa-solid fa-heart"></i>
+                        <span>DONATE NOW</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Toggle -->
+                <div class="flex items-center gap-2 xl:hidden">
+                    <a href="#donate" class="md:hidden bg-fcn-red text-white font-display font-bold text-xs px-3.5 py-2.5 rounded-lg shadow">
+                        DONATE
+                    </a>
+                    <button id="mobile-menu-btn" type="button" class="p-2.5 rounded-xl text-fcn-navy hover:bg-fcn-grey focus:outline-none border border-slate-200" aria-expanded="false" aria-label="Open menu">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden xl:hidden bg-white border-t border-slate-200 shadow-2xl">
+            <div class="px-4 pt-3 pb-6 space-y-1.5">
+                <a href="#home" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-fcn-navy hover:bg-fcn-grey">Home</a>
+                <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-fcn-navy hover:bg-fcn-grey">About FCN</a>
+                <a href="#mission" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-fcn-navy hover:bg-fcn-grey">Our Mission</a>
+                <a href="#work" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-fcn-navy hover:bg-fcn-grey">Our Work & Programmes</a>
+                <a href="#partners" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-fcn-navy hover:bg-fcn-grey">Partners</a>
+                <a href="#impact" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-fcn-navy hover:bg-fcn-grey">Our Impact</a>
+                <a href="#stories" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-fcn-navy hover:bg-fcn-grey">Stories & News</a>
+                <a href="#donate" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-fcn-navy hover:bg-fcn-grey">Donate</a>
+                <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-fcn-navy hover:bg-fcn-grey">Contact</a>
+                <div class="pt-3 border-t border-slate-100 flex flex-col gap-2.5">
+                    <a href="#donate" class="mobile-nav-link w-full text-center bg-fcn-red text-white font-display font-bold py-3.5 rounded-xl shadow-md">
+                        DONATE NOW
+                    </a>
+                    <button onclick="toggleManageModal(); closeMobileMenu();" class="w-full text-center bg-fcn-grey text-fcn-navy font-semibold py-3 rounded-xl text-sm border border-slate-200">
+                        <i class="fa-solid fa-sliders mr-1.5"></i> FCN Content & Media Updates
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION – FIRST IMPRESSION -->
+    <section id="home" class="relative min-h-[92vh] flex items-center bg-fcn-navy overflow-hidden">
+        <!-- Full-Width Dynamic Visual Background (Video + High-Res Authentic South African Community Fallback) -->
+        <div class="absolute inset-0 z-0 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1531983412531-1f49a365ffed?auto=format&fit=crop&w=2000&q=80" 
+                 alt="South African father and child smiling together in warm sunlight" 
+                 class="w-full h-full object-cover object-center hero-motion-bg opacity-45"
+                 onerror="this.src='https://placehold.co/1920x1080/0B1D3A/FFFFFF?text=FCN+Community'">
+            <!-- Deep Navy Gradient Overlay for Maximum Legibility -->
+            <div class="absolute inset-0 bg-gradient-to-r from-fcn-navy via-fcn-navy/90 to-fcn-navy/60"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-fcn-navy via-transparent to-fcn-navy/40"></div>
+        </div>
+
+        <!-- Animated Hexagonal Mosaic Floating Accents -->
+        <div class="absolute inset-0 z-0 pointer-events-none overflow-hidden" aria-hidden="true">
+            <!-- Top Right Cluster -->
+            <div class="absolute -top-10 -right-10 w-80 h-80 opacity-25 animate-hex-1">
+                <svg viewBox="0 0 200 200" class="w-full h-full">
+                    <polygon points="70,16 100,34 100,68 70,86 40,68 40,34" fill="#22C55E"/>
+                    <polygon points="130,16 160,34 160,68 130,86 100,68 100,34" fill="#EAB308"/>
+                    <polygon points="100,68 130,86 130,120 100,138 70,120 70,86" fill="#F97316"/>
+                    <polygon points="160,68 190,86 190,120 160,138 130,120 130,86" fill="#DC2626"/>
+                </svg>
+            </div>
+            <!-- Bottom Left Cluster -->
+            <div class="absolute bottom-10 left-10 w-64 h-64 opacity-20 animate-hex-2 hidden md:block">
+                <svg viewBox="0 0 200 200" class="w-full h-full">
+                    <polygon points="60,20 95,40 95,80 60,100 25,80 25,40" fill="#F97316"/>
+                    <polygon points="130,20 165,40 165,80 130,100 95,80 95,40" fill="#22C55E"/>
+                    <polygon points="95,80 130,100 130,140 95,160 60,140 60,100" fill="#EAB308"/>
+                </svg>
+            </div>
+        </div>
+
+        <!-- Hero Content Container -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 w-full">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-8 space-y-8">
+                    <!-- Official Registration & Identity Pill -->
+                    <div class="inline-flex flex-wrap items-center gap-3 bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-4 py-2 text-white text-xs sm:text-sm font-medium">
+                        <span class="flex h-2.5 w-2.5 relative">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-fcn-greenBright opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-fcn-greenBright"></span>
+                        </span>
+                        <span>Registered South African Non-Profit • NPO 318-731</span>
+                    </div>
+
+                    <!-- Main Headline -->
+                    <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl text-white tracking-tight leading-[1.12]">
+                        FATHERS UNITED.<br>
+                        <span class="text-fcn-yellow">FAMILIES EMPOWERED.</span><br>
+                        <span class="text-fcn-greenBright">NEURODIVERSITY</span> CELEBRATED.
+                    </h1>
+
+                    <!-- Supporting Description -->
+                    <p class="text-lg sm:text-xl text-slate-200 max-w-2xl leading-relaxed font-normal">
+                        Advocating for, supporting and empowering the neurodiverse community through education, inclusion, resources, opportunities and a supportive community of fathers and families.
+                    </p>
+
+                    <!-- Two Prominent Calls To Action -->
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <a href="#donate" class="bg-fcn-green hover:bg-green-600 text-white font-display font-bold text-base px-8 py-4 rounded-xl shadow-xl shadow-fcn-green/25 transition-all transform hover:-translate-y-1 flex items-center justify-center gap-3">
+                            <span>SUPPORT OUR MISSION</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#partners" class="bg-white/10 hover:bg-white text-white hover:text-fcn-navy border-2 border-white/80 font-display font-bold text-base px-8 py-4 rounded-xl backdrop-blur-sm transition-all transform hover:-translate-y-1 flex items-center justify-center gap-3">
+                            <span>BECOME A PARTNER</span>
+                            <i class="fa-solid fa-handshake"></i>
+                        </a>
+                    </div>
+
+                    <!-- Trust & Official Identifier Bar -->
+                    <div class="pt-6 border-t border-white/15 flex flex-wrap items-center gap-x-8 gap-y-3 text-xs sm:text-sm text-slate-300">
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-shield-halved text-fcn-yellow"></i>
+                            <span>NPC: 2024/861631/08</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-location-dot text-fcn-orange"></i>
+                            <span>South Africa • Global Relevance</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-envelope text-fcn-greenBright"></i>
+                            <a href="mailto:info@fcnza.org" class="hover:text-white underline decoration-white/30">info@fcnza.org</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Signature Hexagonal Mosaic Emblem Card -->
+                <div class="lg:col-span-4 flex justify-center">
+                    <div class="relative bg-white/10 backdrop-blur-md border border-white/20 p-8 rounded-3xl shadow-2xl max-w-sm w-full text-center animate-hex-3">
+                        <div class="mx-auto w-44 h-44 mb-5">
+                            <svg viewBox="0 0 200 200" class="w-full h-full drop-shadow-xl">
+                                <!-- Signature Multi-Colour FCN Hexagonal Mosaic -->
+                                <polygon points="70,15 100,32 100,66 70,83 40,66 40,32" fill="#22C55E" stroke="#FFFFFF" stroke-width="2"/>
+                                <polygon points="130,15 160,32 160,66 130,83 100,66 100,32" fill="#EAB308" stroke="#FFFFFF" stroke-width="2"/>
+                                <polygon points="40,66 70,83 70,117 40,134 10,117 10,83" fill="#F97316" stroke="#FFFFFF" stroke-width="2"/>
+                                <polygon points="100,66 130,83 130,117 100,134 70,117 70,83" fill="#0B1D3A" stroke="#FFFFFF" stroke-width="2.5"/>
+                                <polygon points="160,66 190,83 190,117 160,134 130,117 130,83" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"/>
+                                <polygon points="70,117 100,134 100,168 70,185 40,168 40,134" fill="#16A34A" stroke="#FFFFFF" stroke-width="2"/>
+                                <polygon points="130,117 160,134 160,168 130,185 100,168 100,134" fill="#F97316" stroke="#FFFFFF" stroke-width="2"/>
+                                <text x="100" y="106" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="22">FCN</text>
+                            </svg>
+                        </div>
+                        <p class="font-display font-bold text-white text-lg">Fathers of Children with Neurodiversity</p>
+                        <p class="text-slate-300 text-xs mt-2 leading-relaxed">
+                            Building a resilient, supportive tribe for fathers, families, and neurodiverse individuals transitioning towards sustainable adulthood.
+                        </p>
+                        <div class="mt-5 pt-4 border-t border-white/15 flex justify-center gap-2">
+                            <span class="w-3 h-3 rounded-full bg-fcn-greenBright"></span>
+                            <span class="w-3 h-3 rounded-full bg-fcn-yellow"></span>
+                            <span class="w-3 h-3 rounded-full bg-fcn-orange"></span>
+                            <span class="w-3 h-3 rounded-full bg-fcn-red"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. ABOUT FCN -->
+    <section id="about" class="py-20 lg:py-28 bg-white bg-hex-pattern relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+                <!-- Editorial Visual Composition -->
+                <div class="lg:col-span-6 reveal">
+                    <div class="relative">
+                        <!-- Main Authentic Photo -->
+                        <div class="rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
+                            <img src="https://images.unsplash.com/photo-1542037104857-ffbb0b9155fb?auto=format&fit=crop&w=1200&q=80" 
+                                 alt="Supportive South African father engaging warmly with his child" 
+                                 class="w-full h-[440px] object-cover"
+                                 onerror="this.src='https://placehold.co/800x600/0B1D3A/FFFFFF?text=FCN+Fathers+and+Families'">
+                        </div>
+                        
+                        <!-- Floating Registration Card -->
+                        <div class="mt-6 sm:mt-0 sm:absolute sm:-bottom-8 sm:-right-6 bg-fcn-navy text-white p-6 rounded-2xl shadow-xl border border-white/10 max-w-xs">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 rounded-xl bg-fcn-yellow/20 text-fcn-yellow flex items-center justify-center text-lg">
+                                    <i class="fa-solid fa-certificate"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs uppercase tracking-wider text-slate-300 font-semibold">Official Credentials</p>
+                                    <p class="font-display font-bold text-sm">Verified Non-Profit</p>
+                                </div>
+                            </div>
+                            <div class="space-y-1.5 text-sm border-t border-white/15 pt-3">
+                                <div class="flex justify-between">
+                                    <span class="text-slate-300">NPO Registration:</span>
+                                    <span class="font-bold text-fcn-greenBright">318-731</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-slate-300">NPC Registration:</span>
+                                    <span class="font-bold text-fcn-yellow">2024/861631/08</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Decorative Mosaic Accent -->
+                        <div class="hidden sm:block absolute -top-6 -left-6 w-20 h-20 -z-10">
+                            <div class="w-full h-full bg-fcn-orange hex-clip opacity-90"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Editorial Content -->
+                <div class="lg:col-span-6 space-y-6 reveal">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-fcn-navy/5 text-fcn-navy font-display font-bold text-xs uppercase tracking-wider">
+                        <span class="w-2 h-2 rounded-full bg-fcn-orange"></span>
+                        <span>About FCN</span>
+                    </div>
+
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-[40px] text-fcn-navy leading-tight">
+                        A COMMUNITY BUILT ON UNDERSTANDING, SUPPORT AND EMPOWERMENT.
+                    </h2>
+
+                    <div class="w-24 h-1.5 rounded-full flex overflow-hidden">
+                        <div class="w-1/4 bg-fcn-greenBright"></div>
+                        <div class="w-1/4 bg-fcn-yellow"></div>
+                        <div class="w-1/4 bg-fcn-orange"></div>
+                        <div class="w-1/4 bg-fcn-red"></div>
+                    </div>
+
+                    <p class="text-lg text-slate-700 leading-relaxed font-medium">
+                        FCN is a South African-focused support and empowerment organisation with global relevance, dedicated to uplifting the neurodiverse community. Founded as a non-profit by a tribe of fathers of neurodiverse children, FCN aims to build a resilient, supportive tribe for fathers and families committed to empowering neurodiverse individuals as they transition towards sustainable adulthood.
+                    </p>
+
+                    <p class="text-base text-slate-600 leading-relaxed">
+                        Across South Africa and beyond, fathers and families navigating neurodiversity often face isolation, stigma, and limited pathways to lifelong independence. FCN transforms shared lived experience into collective action—connecting parents with trusted guidance, fostering community acceptance, and creating practical stepping stones toward dignity and inclusion.
+                    </p>
+
+                    <!-- Core Pillars Badges -->
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-3">
+                        <div class="p-4 rounded-2xl bg-fcn-grey border border-slate-200/70">
+                            <i class="fa-solid fa-people-group text-fcn-green text-xl mb-2"></i>
+                            <p class="font-display font-bold text-sm text-fcn-navy">Tribe of Fathers</p>
+                            <p class="text-xs text-slate-600 mt-0.5">Peer solidarity & shared strength</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-fcn-grey border border-slate-200/70">
+                            <i class="fa-solid fa-hands-holding-child text-fcn-orange text-xl mb-2"></i>
+                            <p class="font-display font-bold text-sm text-fcn-navy">Family Resilience</p>
+                            <p class="text-xs text-slate-600 mt-0.5">Resources & practical guidance</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-fcn-grey border border-slate-200/70 col-span-2 sm:col-span-1">
+                            <i class="fa-solid fa-seedling text-fcn-red text-xl mb-2"></i>
+                            <p class="font-display font-bold text-sm text-fcn-navy">Sustainable Adulthood</p>
+                            <p class="text-xs text-slate-600 mt-0.5">Pathways to independence</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. OUR MISSION, VISION AND PURPOSE -->
+    <section id="mission" class="py-20 lg:py-28 bg-fcn-navy bg-hex-pattern-dark text-white relative overflow-hidden">
+        <!-- Subtle Background Glow -->
+        <div class="absolute top-0 right-1/4 w-96 h-96 bg-fcn-green/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-1/4 w-96 h-96 bg-fcn-orange/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-white/10 text-fcn-yellow font-display font-bold text-xs uppercase tracking-widest mb-4">
+                    Our Guiding Compass
+                </span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-white">
+                    DRIVEN BY PURPOSE, UNITED IN ACTION
+                </h2>
+                <p class="text-slate-300 mt-4 text-lg">
+                    Every initiative, conversation, and partnership at FCN is anchored in three core commitments.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1: MISSION -->
+                <div class="reveal bg-fcn-navyLight/90 backdrop-blur-md border border-white/15 rounded-3xl p-8 lg:p-10 relative overflow-hidden group hover:border-fcn-greenBright transition-all duration-300 hover:-translate-y-1.5 shadow-xl">
+                    <div class="absolute top-0 left-0 w-full h-1.5 bg-fcn-greenBright"></div>
+                    <div class="w-16 h-16 hex-clip bg-fcn-greenBright/20 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-bullhorn text-2xl text-fcn-greenBright"></i>
+                    </div>
+                    <span class="text-xs font-display font-bold uppercase tracking-widest text-fcn-greenBright">Our Mission</span>
+                    <h3 class="font-display font-extrabold text-2xl text-white mt-2 mb-4 leading-snug">
+                        "We Advocate, Support and Empower the Neurodiverse community."
+                    </h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Standing beside neurodiverse individuals, fathers, and families to champion dignity, practical resources, and meaningful life opportunities.
+                    </p>
+                </div>
+
+                <!-- Card 2: VISION -->
+                <div class="reveal bg-fcn-navyLight/90 backdrop-blur-md border border-white/15 rounded-3xl p-8 lg:p-10 relative overflow-hidden group hover:border-fcn-yellow transition-all duration-300 hover:-translate-y-1.5 shadow-xl" style="transition-delay: 100ms;">
+                    <div class="absolute top-0 left-0 w-full h-1.5 bg-fcn-yellow"></div>
+                    <div class="w-16 h-16 hex-clip bg-fcn-yellow/20 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-eye text-2xl text-fcn-yellow"></i>
+                    </div>
+                    <span class="text-xs font-display font-bold uppercase tracking-widest text-fcn-yellow">Our Vision</span>
+                    <h3 class="font-display font-extrabold text-2xl text-white mt-2 mb-4 leading-snug">
+                        "A world where Neurodiverse Communities are Integrated, Seen and Heard."
+                    </h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Envisioning communities across South Africa and the globe where neurodiversity is embraced as an integral part of human strength.
+                    </p>
+                </div>
+
+                <!-- Card 3: WHY WE EXIST -->
+                <div class="reveal bg-fcn-navyLight/90 backdrop-blur-md border border-white/15 rounded-3xl p-8 lg:p-10 relative overflow-hidden group hover:border-fcn-orange transition-all duration-300 hover:-translate-y-1.5 shadow-xl" style="transition-delay: 200ms;">
+                    <div class="absolute top-0 left-0 w-full h-1.5 bg-fcn-orange"></div>
+                    <div class="w-16 h-16 hex-clip bg-fcn-orange/20 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-compass text-2xl text-fcn-orange"></i>
+                    </div>
+                    <span class="text-xs font-display font-bold uppercase tracking-widest text-fcn-orange">Why We Exist</span>
+                    <h3 class="font-display font-extrabold text-2xl text-white mt-2 mb-4 leading-snug">
+                        "To Drive Inclusion of the Neurodiverse Community."
+                    </h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Breaking down barriers in education, workplaces, and neighbourhoods so neurodiverse individuals can thrive with autonomy and belonging.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. OUR WORK AND PROGRAMMES -->
+    <section id="work" class="py-20 lg:py-28 bg-fcn-grey relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-fcn-navy/5 text-fcn-navy font-display font-bold text-xs uppercase tracking-wider mb-4">
+                    <span class="w-2 h-2 rounded-full bg-fcn-green"></span>
+                    <span>Our Work & Programmes</span>
+                </div>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-fcn-navy">
+                    HOLISTIC SUPPORT ACROSS THREE CORE PILLARS
+                </h2>
+                <p class="text-slate-600 mt-4 text-lg">
+                    We work directly with neurodiverse individuals, fathers, families, and the wider community to build sustainable pathways to inclusion and independence.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Pillar A: Supporting the Neurodiverse Community -->
+                <div class="reveal bg-white rounded-3xl shadow-lg border border-slate-200/80 overflow-hidden flex flex-col group hover:shadow-2xl transition-all duration-300">
+                    <div class="relative h-60 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80" 
+                             alt="Educational workshop and skills development for neurodiverse individuals" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                             onerror="this.src='https://placehold.co/800x500/16A34A/FFFFFF?text=Neurodiverse+Community'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-fcn-navy/90 via-fcn-navy/30 to-transparent"></div>
+                        <div class="absolute top-4 left-4 bg-fcn-green text-white font-display font-bold text-xs px-3.5 py-1.5 rounded-full shadow">
+                            PILLAR A
+                        </div>
+                        <h3 class="absolute bottom-4 left-6 right-6 font-display font-extrabold text-xl text-white leading-snug">
+                            SUPPORTING THE NEURODIVERSE COMMUNITY
+                        </h3>
+                    </div>
+                    <div class="p-7 flex-1 flex flex-col justify-between">
+                        <ul class="space-y-3 text-slate-700 text-sm mb-8">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-fcn-green mt-1 shrink-0"></i>
+                                <span>Raising funds for various support programmes.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-fcn-green mt-1 shrink-0"></i>
+                                <span>Creating opportunities to foster some level of independence.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-fcn-green mt-1 shrink-0"></i>
+                                <span>Promoting integration.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-fcn-green mt-1 shrink-0"></i>
+                                <span>Education and awareness.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-fcn-green mt-1 shrink-0"></i>
+                                <span>Access to resources.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-fcn-green mt-1 shrink-0"></i>
+                                <span>Inclusion.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-fcn-green mt-1 shrink-0"></i>
+                                <span>Workshops and structures to assist with transitioning into the job market.</span>
+                            </li>
+                        </ul>
+                        <a href="#donate" class="w-full py-3.5 px-5 rounded-xl bg-fcn-green/10 hover:bg-fcn-green text-fcn-green hover:text-white font-display font-bold text-sm text-center transition-colors flex items-center justify-center gap-2">
+                            <span>Fund Community Programmes</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Pillar B: Supporting Fathers and Families -->
+                <div class="reveal bg-white rounded-3xl shadow-lg border border-slate-200/80 overflow-hidden flex flex-col group hover:shadow-2xl transition-all duration-300" style="transition-delay: 100ms;">
+                    <div class="relative h-60 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=900&q=80" 
+                             alt="Fathers and families standing together in mutual support" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                             onerror="this.src='https://placehold.co/800x500/F97316/FFFFFF?text=Fathers+and+Families'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-fcn-navy/90 via-fcn-navy/30 to-transparent"></div>
+                        <div class="absolute top-4 left-4 bg-fcn-orange text-white font-display font-bold text-xs px-3.5 py-1.5 rounded-full shadow">
+                            PILLAR B
+                        </div>
+                        <h3 class="absolute bottom-4 left-6 right-6 font-display font-extrabold text-xl text-white leading-snug">
+                            SUPPORTING FATHERS AND FAMILIES
+                        </h3>
+                    </div>
+                    <div class="p-7 flex-1 flex flex-col justify-between">
+                        <ul class="space-y-3 text-slate-700 text-sm mb-8">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-fcn-orange mt-1 shrink-0"></i>
+                                <span>Reaching fathers and families.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-fcn-orange mt-1 shrink-0"></i>
+                                <span>Education and awareness.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-fcn-orange mt-1 shrink-0"></i>
+                                <span>Listening and sharing experiences.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-fcn-orange mt-1 shrink-0"></i>
+                                <span>Connecting families with relevant resources and professionals.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-fcn-orange mt-1 shrink-0"></i>
+                                <span>Building a supportive community.</span>
+                            </li>
+                        </ul>
+                        <a href="#contact" onclick="preselectEnquiry('Father and family support')" class="w-full py-3.5 px-5 rounded-xl bg-fcn-orange/10 hover:bg-fcn-orange text-fcn-orange hover:text-white font-display font-bold text-sm text-center transition-colors flex items-center justify-center gap-2">
+                            <span>Connect With Our Father Tribe</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Pillar C: Broader Community Empowerment -->
+                <div class="reveal bg-white rounded-3xl shadow-lg border border-slate-200/80 overflow-hidden flex flex-col group hover:shadow-2xl transition-all duration-300" style="transition-delay: 200ms;">
+                    <div class="relative h-60 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=80" 
+                             alt="Diverse community members collaborating and building awareness" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                             onerror="this.src='https://placehold.co/800x500/DC2626/FFFFFF?text=Community+Empowerment'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-fcn-navy/90 via-fcn-navy/30 to-transparent"></div>
+                        <div class="absolute top-4 left-4 bg-fcn-red text-white font-display font-bold text-xs px-3.5 py-1.5 rounded-full shadow">
+                            PILLAR C
+                        </div>
+                        <h3 class="absolute bottom-4 left-6 right-6 font-display font-extrabold text-xl text-white leading-snug">
+                            BROADER COMMUNITY EMPOWERMENT
+                        </h3>
+                    </div>
+                    <div class="p-7 flex-1 flex flex-col justify-between">
+                        <ul class="space-y-3 text-slate-700 text-sm mb-8">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-fcn-red mt-1 shrink-0"></i>
+                                <span>Community education.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-fcn-red mt-1 shrink-0"></i>
+                                <span>Access to resources.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-fcn-red mt-1 shrink-0"></i>
+                                <span>Inclusion.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-fcn-red mt-1 shrink-0"></i>
+                                <span>Acceptance.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-fcn-red mt-1 shrink-0"></i>
+                                <span>Understanding.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-fcn-red mt-1 shrink-0"></i>
+                                <span>Promoting awareness of neurodiversity.</span>
+                            </li>
+                        </ul>
+                        <a href="#contact" onclick="preselectEnquiry('Events and programmes')" class="w-full py-3.5 px-5 rounded-xl bg-fcn-red/10 hover:bg-fcn-red text-fcn-red hover:text-white font-display font-bold text-sm text-center transition-colors flex items-center justify-center gap-2">
+                            <span>Host an Awareness Session</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. OUR PARTNERS AND COLLABORATIONS -->
+    <section id="partners" class="py-20 lg:py-28 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14 reveal">
+                <div class="max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-fcn-navy/5 text-fcn-navy font-display font-bold text-xs uppercase tracking-wider mb-4">
+                        <span class="w-2 h-2 rounded-full bg-fcn-yellow"></span>
+                        <span>Strategic Alliances</span>
+                    </div>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-fcn-navy leading-tight">
+                        TOGETHER, WE CREATE A MORE INCLUSIVE WORLD.
+                    </h2>
+                    <p class="text-slate-600 mt-4 text-lg">
+                        Meaningful systemic change happens when corporates, institutions, professionals, and community organisations unite with families.
+                    </p>
+                </div>
+                <button onclick="toggleManageModal('partners')" class="self-start lg:self-end px-4 py-2.5 rounded-xl bg-fcn-grey hover:bg-slate-200 text-fcn-navy font-semibold text-xs border border-slate-200 transition-colors flex items-center gap-2">
+                    <i class="fa-solid fa-plus-circle text-fcn-green"></i>
+                    <span>Add / Update Partner Logos</span>
+                </button>
+            </div>
+
+            <!-- Dynamic Partner Logo Gallery (No fictional partners invented; displays official partner slots ready for FCN-approved logos) -->
+            <div id="partners-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-14 reveal">
+                <!-- Populated by JS with clean, authentic partner slots & any FCN-added partners -->
+            </div>
+
+            <!-- Prominent Partner Call to Action Banner -->
+            <div class="reveal bg-fcn-navy rounded-3xl p-8 sm:p-12 text-white relative overflow-hidden shadow-2xl">
+                <div class="absolute right-0 top-0 bottom-0 w-1/3 bg-gradient-to-l from-fcn-green/20 to-transparent pointer-events-none"></div>
+                <div class="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-8">
+                    <div class="max-w-2xl text-center lg:text-left">
+                        <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-white">
+                            Become an FCN Partner – Let's Build Something Meaningful Together.
+                        </h3>
+                        <p class="text-slate-300 mt-3 text-base">
+                            Whether you represent a corporate CSI initiative, educational institution, therapy practice, or international foundation, your partnership directly accelerates neurodiversity inclusion.
+                        </p>
+                    </div>
+                    <a href="#contact" onclick="preselectEnquiry('Partnership opportunities')" class="shrink-0 bg-fcn-yellow hover:bg-yellow-400 text-fcn-navy font-display font-extrabold px-8 py-4 rounded-xl shadow-lg transition-transform hover:-translate-y-0.5 flex items-center gap-2.5">
+                        <span>PARTNER WITH FCN</span>
+                        <i class="fa-solid fa-handshake"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. OUR IMPACT AND COMMUNITY ACTIVITIES -->
+    <section id="impact" class="py-20 lg:py-28 bg-fcn-grey relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal">
+                <div class="max-w-3xl">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-fcn-navy/5 text-fcn-navy font-display font-bold text-xs uppercase tracking-wider mb-4">
+                        <span class="w-2 h-2 rounded-full bg-fcn-red"></span>
+                        <span>On The Ground</span>
+                    </div>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-fcn-navy">
+                        OUR IMPACT & COMMUNITY ACTIVITIES
+                    </h2>
+                    <p class="text-slate-600 mt-4 text-lg">
+                        Explore FCN's real community engagements, father support circles, educational workshops, and awareness initiatives across South Africa.
+                    </p>
+                </div>
+                <button onclick="toggleManageModal('media')" class="self-start lg:self-end px-4 py-2.5 rounded-xl bg-fcn-navy hover:bg-fcn-navyLight text-white font-semibold text-xs shadow transition-colors flex items-center gap-2">
+                    <i class="fa-solid fa-cloud-arrow-up text-fcn-yellow"></i>
+                    <span>Upload Photos & Videos</span>
+                </button>
+            </div>
+
+            <!-- Activity Area Filter Pills -->
+            <div class="flex flex-wrap gap-2.5 mb-10 reveal" id="impact-filters">
+                <button data-filter="all" class="impact-filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-display font-bold bg-fcn-navy text-white transition-all">All Focus Areas</button>
+                <button data-filter="Community engagement" class="impact-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-fcn-navy hover:bg-fcn-navy/10 border border-slate-200 transition-all">Community Engagement</button>
+                <button data-filter="Awareness campaigns" class="impact-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-fcn-navy hover:bg-fcn-navy/10 border border-slate-200 transition-all">Awareness Campaigns</button>
+                <button data-filter="Father and family support" class="impact-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-fcn-navy hover:bg-fcn-navy/10 border border-slate-200 transition-all">Father & Family Support</button>
+                <button data-filter="Educational programmes" class="impact-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-fcn-navy hover:bg-fcn-navy/10 border border-slate-200 transition-all">Educational Programmes</button>
+                <button data-filter="Workshops and events" class="impact-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-fcn-navy hover:bg-fcn-navy/10 border border-slate-200 transition-all">Workshops & Events</button>
+                <button data-filter="Fundraising initiatives" class="impact-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-fcn-navy hover:bg-fcn-navy/10 border border-slate-200 transition-all">Fundraising Initiatives</button>
+            </div>
+
+            <!-- Dynamic Impact & Activity Gallery Grid -->
+            <div id="impact-gallery" class="grid md:grid-cols-2 lg:grid-cols-3 gap-7 reveal">
+                <!-- Rendered via JS so FCN can effortlessly add new photographs and video highlights -->
+            </div>
+
+            <!-- Official Social Feed Reference Callout -->
+            <div class="mt-12 bg-white rounded-2xl p-6 border border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4 reveal">
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-blue-600/10 text-blue-600 flex items-center justify-center text-2xl shrink-0">
+                        <i class="fa-brands fa-facebook"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-display font-bold text-fcn-navy text-base">Follow FCN's Live Community Updates on Facebook</h4>
+                        <p class="text-slate-600 text-sm">View our latest community posts, outreach highlights, and announcements directly from FCN's official social pages.</p>
+                    </div>
+                </div>
+                <div class="flex flex-wrap gap-3 shrink-0">
+                    <a href="https://www.facebook.com/share/1KrXobZ9iC/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-fcn-navy hover:bg-fcn-navyLight text-white font-semibold text-xs transition-colors flex items-center gap-2">
+                        <span>FCN Facebook Page</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                    <a href="https://www.facebook.com/share/p/19k8iTWhJm/" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-fcn-grey hover:bg-slate-200 text-fcn-navy font-semibold text-xs border border-slate-200 transition-colors flex items-center gap-2">
+                        <span>Featured Community Post</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. DONATE TO FCN – LOCAL AND INTERNATIONAL DONATIONS -->
+    <section id="donate" class="py-20 lg:py-28 bg-fcn-navy bg-hex-pattern-dark text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-fcn-greenBright/20 text-fcn-greenBright font-display font-bold text-xs uppercase tracking-widest mb-4">
+                    Invest In Inclusion
+                </span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-white">
+                    YOUR SUPPORT CAN CHANGE A LIFE.
+                </h2>
+                <p class="text-slate-300 mt-4 text-lg leading-relaxed">
+                    Every contribution helps strengthen our mission of supporting fathers, empowering families and creating meaningful opportunities for the neurodiverse community. Whether you are in South Africa or anywhere around the world, you can become part of the FCN journey.
+                </p>
+            </div>
+
+            <!-- Pathway Selector Tabs -->
+            <div class="max-w-5xl mx-auto reveal">
+                <div class="flex flex-col sm:flex-row justify-center gap-4 mb-10">
+                    <button id="tab-sa" onclick="switchDonationTab('sa')" class="flex-1 sm:max-w-xs py-4 px-6 rounded-2xl font-display font-bold text-sm sm:text-base flex items-center justify-center gap-3 bg-fcn-green text-white shadow-lg shadow-fcn-green/30 transition-all border-2 border-fcn-greenBright">
+                        <span class="text-xl">🇿🇦</span>
+                        <span>SOUTH AFRICAN DONORS (ZAR)</span>
+                    </button>
+                    <button id="tab-intl" onclick="switchDonationTab('intl')" class="flex-1 sm:max-w-xs py-4 px-6 rounded-2xl font-display font-bold text-sm sm:text-base flex items-center justify-center gap-3 bg-white/10 text-white hover:bg-white/20 transition-all border-2 border-white/20">
+                        <span class="text-xl">🌍</span>
+                        <span>INTERNATIONAL DONORS</span>
+                    </button>
+                </div>
+
+                <!-- PATHWAY 1: SOUTH AFRICAN DONORS -->
+                <div id="panel-sa" class="bg-white text-fcn-navy rounded-3xl shadow-2xl overflow-hidden border border-white/20">
+                    <div class="grid lg:grid-cols-12">
+                        <!-- Left: Amount Selection & Secure SA Payment Gateway Routing -->
+                        <div class="lg:col-span-7 p-7 sm:p-10">
+                            <div class="flex items-center justify-between mb-6">
+                                <div>
+                                    <span class="text-xs font-display font-bold uppercase tracking-wider text-fcn-green">South African Contribution</span>
+                                    <h3 class="font-display font-extrabold text-2xl text-fcn-navy mt-1">Select Donation Amount (ZAR)</h3>
+                                </div>
+                                <span class="px-3 py-1 rounded-lg bg-fcn-grey text-fcn-navy font-bold text-xs">ZAR (R)</span>
+                            </div>
+
+                            <!-- Preset ZAR Amounts -->
+                            <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-5" id="zar-presets">
+                                <button type="button" onclick="selectZarAmount(100, this)" class="zar-btn py-3.5 px-4 rounded-xl border-2 border-slate-200 hover:border-fcn-green font-display font-bold text-lg text-fcn-navy transition-all">R100</button>
+                                <button type="button" onclick="selectZarAmount(250, this)" class="zar-btn py-3.5 px-4 rounded-xl border-2 border-fcn-green bg-fcn-green/10 font-display font-bold text-lg text-fcn-green transition-all">R250</button>
+                                <button type="button" onclick="selectZarAmount(500, this)" class="zar-btn py-3.5 px-4 rounded-xl border-2 border-slate-200 hover:border-fcn-green font-display font-bold text-lg text-fcn-navy transition-all">R500</button>
+                                <button type="button" onclick="selectZarAmount(1000, this)" class="zar-btn py-3.5 px-4 rounded-xl border-2 border-slate-200 hover:border-fcn-green font-display font-bold text-lg text-fcn-navy transition-all">R1,000</button>
+                                <button type="button" onclick="selectZarAmount(2500, this)" class="zar-btn py-3.5 px-4 rounded-xl border-2 border-slate-200 hover:border-fcn-green font-display font-bold text-lg text-fcn-navy transition-all">R2,500</button>
+                                <button type="button" onclick="focusCustomZar(this)" class="zar-btn py-3.5 px-4 rounded-xl border-2 border-slate-200 hover:border-fcn-green font-display font-bold text-sm text-fcn-navy transition-all">Other Amount</button>
+                            </div>
+
+                            <!-- Custom Amount Input -->
+                            <div class="mb-6">
+                                <label for="custom-zar-input" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Custom Amount (ZAR)</label>
+                                <div class="relative">
+                                    <span class="absolute left-4 top-1/2 -translate-y-1/2 font-display font-extrabold text-slate-500">R</span>
+                                    <input type="number" id="custom-zar-input" value="250" min="10" step="10" class="w-full pl-10 pr-4 py-3.5 rounded-xl border-2 border-slate-200 focus:border-fcn-green focus:outline-none font-display font-bold text-lg text-fcn-navy" placeholder="Enter amount in Rand">
+                                </div>
+                            </div>
+
+                            <!-- Optional Receipt & Acknowledgement Details -->
+                            <div class="bg-fcn-grey p-4 rounded-2xl mb-6 border border-slate-200/80">
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" id="sa-receipt-check" onchange="toggleReceiptFields('sa')" class="w-4 h-4 accent-fcn-green rounded">
+                                    <span class="text-sm font-semibold text-fcn-navy">Request official donation acknowledgement & receipt</span>
+                                </label>
+                                <div id="sa-receipt-fields" class="hidden grid sm:grid-cols-2 gap-3 mt-4 pt-3 border-t border-slate-200">
+                                    <input type="text" id="sa-donor-name" placeholder="Full Name / Organisation" class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-fcn-green">
+                                    <input type="email" id="sa-donor-email" placeholder="Email for Receipt" class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-fcn-green">
+                                </div>
+                            </div>
+
+                            <!-- Secure SA Payment Gateway Action (Honest routing / configuration check - never simulates fake payment) -->
+                            <button type="button" onclick="initiateDonationGateway('SA')" class="w-full bg-fcn-green hover:bg-green-700 text-white font-display font-extrabold py-4 px-6 rounded-xl shadow-lg transition-all flex items-center justify-center gap-3 text-base">
+                                <i class="fa-solid fa-lock"></i>
+                                <span>PROCEED TO SECURE SA ONLINE PAYMENT</span>
+                            </button>
+                            <p class="text-xs text-slate-500 mt-3 text-center">
+                                Supports South African EFT, Instant EFT, and Card payments via FCN's authorised payment channel.
+                            </p>
+                        </div>
+
+                        <!-- Right: Direct South African Bank Transfer Details (FNB) -->
+                        <div class="lg:col-span-5 bg-fcn-grey p-7 sm:p-10 border-t lg:border-t-0 lg:border-l border-slate-200 flex flex-col justify-between">
+                            <div>
+                                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-fcn-navy text-white text-xs font-bold mb-4">
+                                    <i class="fa-solid fa-building-columns text-fcn-yellow"></i>
+                                    <span>DIRECT BANK TRANSFER (EFT)</span>
+                                </div>
+                                <h4 class="font-display font-extrabold text-xl text-fcn-navy mb-2">FCN Official Bank Details</h4>
+                                <p class="text-xs text-slate-600 mb-5">
+                                    Make a direct EFT deposit into FCN's official First National Bank (FNB) Gold Business Account:
+                                </p>
+
+                                <div class="bg-white rounded-2xl p-5 border border-slate-200 space-y-3 text-sm shadow-sm">
+                                    <div class="flex justify-between items-center border-b border-slate-100 pb-2">
+                                        <span class="text-slate-500">Account Holder:</span>
+                                        <span class="font-bold text-fcn-navy text-right">FCN (NPO 318-731)</span>
+                                    </div>
+                                    <div class="flex justify-between items-center border-b border-slate-100 pb-2">
+                                        <span class="text-slate-500">Bank:</span>
+                                        <span class="font-bold text-fcn-navy">FNB</span>
+                                    </div>
+                                    <div class="flex justify-between items-center border-b border-slate-100 pb-2">
+                                        <span class="text-slate-500">Account Type:</span>
+                                        <span class="font-bold text-fcn-navy">Gold Business Account</span>
+                                    </div>
+                                    <div class="flex justify-between items-center border-b border-slate-100 pb-2">
+                                        <span class="text-slate-500">Account Number:</span>
+                                        <div class="flex items-center gap-2">
+                                            <span class="font-mono font-extrabold text-fcn-navy text-base" id="fnb-acc-num">63148460156</span>
+                                            <button type="button" onclick="copyText('63148460156', 'Account Number')" class="text-xs px-2 py-1 rounded bg-fcn-grey hover:bg-fcn-navy hover:text-white text-fcn-navy transition-colors" title="Copy Account Number">
+                                                <i class="fa-regular fa-copy"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="flex justify-between items-center border-b border-slate-100 pb-2">
+                                        <span class="text-slate-500">Branch Code:</span>
+                                        <div class="flex items-center gap-2">
+                                            <span class="font-mono font-bold text-fcn-navy">210636</span>
+                                            <button type="button" onclick="copyText('210636', 'Branch Code')" class="text-xs px-2 py-1 rounded bg-fcn-grey hover:bg-fcn-navy hover:text-white text-fcn-navy transition-colors" title="Copy Branch Code">
+                                                <i class="fa-regular fa-copy"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="flex justify-between items-center border-b border-slate-100 pb-2">
+                                        <span class="text-slate-500">Branch Name:</span>
+                                        <span class="font-bold text-fcn-navy">Cradlestone Mall</span>
+                                    </div>
+                                    <div class="flex justify-between items-center">
+                                        <span class="text-slate-500">SWIFT Code:</span>
+                                        <div class="flex items-center gap-2">
+                                            <span class="font-mono font-bold text-fcn-navy">FIRNZAJJ</span>
+                                            <button type="button" onclick="copyText('FIRNZAJJ', 'SWIFT Code')" class="text-xs px-2 py-1 rounded bg-fcn-grey hover:bg-fcn-navy hover:text-white text-fcn-navy transition-colors" title="Copy SWIFT Code">
+                                                <i class="fa-regular fa-copy"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-6 pt-4 border-t border-slate-200 text-xs text-slate-600">
+                                <p class="font-semibold text-fcn-navy mb-1">Reference Tip:</p>
+                                <p>Please use your <strong>Name / Organisation</strong> as payment reference and email proof of payment to <a href="mailto:info@fcnza.org" class="text-fcn-green font-bold underline">info@fcnza.org</a> for an official receipt.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PATHWAY 2: INTERNATIONAL DONORS -->
+                <div id="panel-intl" class="hidden bg-white text-fcn-navy rounded-3xl shadow-2xl overflow-hidden border border-white/20">
+                    <div class="grid lg:grid-cols-12">
+                        <div class="lg:col-span-7 p-7 sm:p-10">
+                            <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+                                <div>
+                                    <span class="text-xs font-display font-bold uppercase tracking-wider text-fcn-orange">Global Supporter Contribution</span>
+                                    <h3 class="font-display font-extrabold text-2xl text-fcn-navy mt-1">International Donation</h3>
+                                </div>
+                                <!-- Currency Selector -->
+                                <div class="flex rounded-xl bg-fcn-grey p-1 border border-slate-200">
+                                    <button type="button" onclick="selectIntlCurrency('USD', '$', this)" class="curr-btn px-3.5 py-1.5 rounded-lg font-display font-bold text-xs bg-fcn-navy text-white transition-all">USD ($)</button>
+                                    <button type="button" onclick="selectIntlCurrency('GBP', '£', this)" class="curr-btn px-3.5 py-1.5 rounded-lg font-display font-bold text-xs text-fcn-navy transition-all">GBP (£)</button>
+                                    <button type="button" onclick="selectIntlCurrency('EUR', '€', this)" class="curr-btn px-3.5 py-1.5 rounded-lg font-display font-bold text-xs text-fcn-navy transition-all">EUR (€)</button>
+                                </div>
+                            </div>
+
+                            <!-- Preset International Amounts -->
+                            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-5">
+                                <button type="button" onclick="selectIntlAmount(25, this)" class="intl-amt-btn py-3.5 px-4 rounded-xl border-2 border-slate-200 hover:border-fcn-orange font-display font-bold text-lg text-fcn-navy transition-all"><span class="curr-sym">$</span>25</button>
+                                <button type="button" onclick="selectIntlAmount(50, this)" class="intl-amt-btn py-3.5 px-4 rounded-xl border-2 border-fcn-orange bg-fcn-orange/10 font-display font-bold text-lg text-fcn-orange transition-all"><span class="curr-sym">$</span>50</button>
+                                <button type="button" onclick="selectIntlAmount(100, this)" class="intl-amt-btn py-3.5 px-4 rounded-xl border-2 border-slate-200 hover:border-fcn-orange font-display font-bold text-lg text-fcn-navy transition-all"><span class="curr-sym">$</span>100</button>
+                                <button type="button" onclick="selectIntlAmount(250, this)" class="intl-amt-btn py-3.5 px-4 rounded-xl border-2 border-slate-200 hover:border-fcn-orange font-display font-bold text-lg text-fcn-navy transition-all"><span class="curr-sym">$</span>250</button>
+                            </div>
+
+                            <!-- Custom International Amount -->
+                            <div class="mb-6">
+                                <label for="custom-intl-input" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Custom Amount (<span id="intl-curr-label">USD</span>)</label>
+                                <div class="relative">
+                                    <span id="intl-input-sym" class="absolute left-4 top-1/2 -translate-y-1/2 font-display font-extrabold text-slate-500">$</span>
+                                    <input type="number" id="custom-intl-input" value="50" min="5" step="5" class="w-full pl-10 pr-4 py-3.5 rounded-xl border-2 border-slate-200 focus:border-fcn-orange focus:outline-none font-display font-bold text-lg text-fcn-navy">
+                                </div>
+                            </div>
+
+                            <!-- Optional Receipt & Acknowledgement -->
+                            <div class="bg-fcn-grey p-4 rounded-2xl mb-6 border border-slate-200/80">
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" id="intl-receipt-check" onchange="toggleReceiptFields('intl')" class="w-4 h-4 accent-fcn-orange rounded">
+                                    <span class="text-sm font-semibold text-fcn-navy">Request official international donation acknowledgement</span>
+                                </label>
+                                <div id="intl-receipt-fields" class="hidden grid sm:grid-cols-2 gap-3 mt-4 pt-3 border-t border-slate-200">
+                                    <input type="text" id="intl-donor-name" placeholder="Full Name / Foundation" class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-fcn-orange">
+                                    <input type="email" id="intl-donor-email" placeholder="Email for Acknowledgement" class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-fcn-orange">
+                                </div>
+                            </div>
+
+                            <!-- International Gateway Button -->
+                            <button type="button" onclick="initiateDonationGateway('INTL')" class="w-full bg-fcn-navy hover:bg-fcn-navyLight text-white font-display font-extrabold py-4 px-6 rounded-xl shadow-lg transition-all flex items-center justify-center gap-3 text-base">
+                                <i class="fa-brands fa-paypal text-fcn-yellow text-xl"></i>
+                                <span>PROCEED TO INTERNATIONAL PAYMENT GATEWAY</span>
+                            </button>
+                            <p class="text-xs text-slate-500 mt-3 text-center">
+                                International contributions via PayPal / International Wire Transfer (SWIFT: FIRNZAJJ) directly support FCN's South African programmes.
+                            </p>
+                        </div>
+
+                        <!-- Right: International Wire & Corporate Sponsorships -->
+                        <div class="lg:col-span-5 bg-fcn-grey p-7 sm:p-10 border-t lg:border-t-0 lg:border-l border-slate-200 flex flex-col justify-between">
+                            <div>
+                                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-fcn-orange text-white text-xs font-bold mb-4">
+                                    <i class="fa-solid fa-globe"></i>
+                                    <span>INTERNATIONAL WIRE / SWIFT</span>
+                                </div>
+                                <h4 class="font-display font-extrabold text-xl text-fcn-navy mb-2">Direct International Transfers</h4>
+                                <p class="text-xs text-slate-600 mb-5">
+                                    International foundations, diaspora supporters, and global partners can also remit directly via SWIFT:
+                                </p>
+                                <div class="bg-white rounded-2xl p-5 border border-slate-200 space-y-2.5 text-sm shadow-sm">
+                                    <div class="flex justify-between">
+                                        <span class="text-slate-500">Beneficiary:</span>
+                                        <span class="font-bold text-fcn-navy">FCN (NPO 318-731)</span>
+                                    </div>
+                                    <div class="flex justify-between">
+                                        <span class="text-slate-500">Bank:</span>
+                                        <span class="font-bold text-fcn-navy">First National Bank (FNB)</span>
+                                    </div>
+                                    <div class="flex justify-between">
+                                        <span class="text-slate-500">Account No:</span>
+                                        <span class="font-mono font-bold text-fcn-navy">63148460156</span>
+                                    </div>
+                                    <div class="flex justify-between">
+                                        <span class="text-slate-500">SWIFT / BIC:</span>
+                                        <span class="font-mono font-extrabold text-fcn-navy">FIRNZAJJ</span>
+                                    </div>
+                                    <div class="flex justify-between">
+                                        <span class="text-slate-500">Branch:</span>
+                                        <span class="font-bold text-fcn-navy">Cradlestone Mall (210636)</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-6 pt-5 border-t border-slate-200">
+                                <h5 class="font-display font-bold text-sm text-fcn-navy mb-1">Corporate & Major Grants</h5>
+                                <p class="text-xs text-slate-600 mb-3">Planning a corporate CSI grant, equipment sponsorship, or multi-year partnership?</p>
+                                <a href="#contact" onclick="preselectEnquiry('Sponsorship')" class="inline-flex items-center gap-2 text-xs font-display font-bold text-fcn-red hover:underline">
+                                    <span>Contact FCN Leadership Directly</span>
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Clear Explanation of How Donations Support FCN's Mission -->
+                <div class="mt-10 grid sm:grid-cols-3 gap-6 text-left">
+                    <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-6">
+                        <div class="w-10 h-10 rounded-xl bg-fcn-greenBright/20 text-fcn-greenBright flex items-center justify-center mb-3">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <h4 class="font-display font-bold text-white text-base">Transition & Life Skills</h4>
+                        <p class="text-slate-300 text-xs mt-1.5 leading-relaxed">Funds workshops and structured pathways helping neurodiverse youth transition into sustainable adulthood and employment.</p>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-6">
+                        <div class="w-10 h-10 rounded-xl bg-fcn-yellow/20 text-fcn-yellow flex items-center justify-center mb-3">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+                        <h4 class="font-display font-bold text-white text-base">Father & Family Circles</h4>
+                        <p class="text-slate-300 text-xs mt-1.5 leading-relaxed">Supports outreach sessions, peer listening groups, and resource navigation for South African fathers and caregivers.</p>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-6">
+                        <div class="w-10 h-10 rounded-xl bg-fcn-orange/20 text-fcn-orange flex items-center justify-center mb-3">
+                            <i class="fa-solid fa-bullhorn"></i>
+                        </div>
+                        <h4 class="font-display font-bold text-white text-base">Community Inclusion</h4>
+                        <p class="text-slate-300 text-xs mt-1.5 leading-relaxed">Enables grassroots awareness campaigns that foster understanding, acceptance, and accessibility across neighbourhoods.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. REAL SOUTH AFRICAN TESTIMONIES -->
+    <section id="testimonials" class="py-20 lg:py-28 bg-white bg-hex-pattern relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14 reveal">
+                <div class="max-w-3xl">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-fcn-navy/5 text-fcn-navy font-display font-bold text-xs uppercase tracking-wider mb-4">
+                        <span class="w-2 h-2 rounded-full bg-fcn-orange"></span>
+                        <span>Community Voices</span>
+                    </div>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-fcn-navy">
+                        REAL VOICES. SHARED EXPERIENCES. STRONGER COMMUNITIES.
+                    </h2>
+                    <p class="text-slate-600 mt-4 text-lg">
+                        Authentic reflections from South African fathers, families, and advocates walking the neurodiversity journey together.
+                    </p>
+                </div>
+                <button onclick="toggleManageModal('testimonials')" class="self-start lg:self-end px-4 py-2.5 rounded-xl bg-fcn-grey hover:bg-slate-200 text-fcn-navy font-semibold text-xs border border-slate-200 transition-colors flex items-center gap-2">
+                    <i class="fa-solid fa-quote-right text-fcn-orange"></i>
+                    <span>Publish Approved Testimony</span>
+                </button>
+            </div>
+
+            <!-- Testimonial Slider / Cards Container (Explicitly labelled placeholders until FCN publishes verified testimonies) -->
+            <div id="testimonials-container" class="grid md:grid-cols-3 gap-8 reveal">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. NEWS, STORIES AND EVENTS -->
+    <section id="stories" class="py-20 lg:py-28 bg-fcn-grey relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14 reveal">
+                <div class="max-w-3xl">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-fcn-navy/5 text-fcn-navy font-display font-bold text-xs uppercase tracking-wider mb-4">
+                        <span class="w-2 h-2 rounded-full bg-fcn-green"></span>
+                        <span>Updates & Events</span>
+                    </div>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-fcn-navy">
+                        NEWS, STORIES & UPCOMING EVENTS
+                    </h2>
+                    <p class="text-slate-600 mt-4 text-lg">
+                        Stay connected with FCN's awareness campaigns, community workshops, fundraising drives, and educational resources.
+                    </p>
+                </div>
+                <button onclick="toggleManageModal('stories')" class="self-start lg:self-end px-4 py-2.5 rounded-xl bg-fcn-navy hover:bg-fcn-navyLight text-white font-semibold text-xs shadow transition-colors flex items-center gap-2">
+                    <i class="fa-solid fa-pen-to-square text-fcn-greenBright"></i>
+                    <span>Publish News / Event</span>
+                </button>
+            </div>
+
+            <div id="stories-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 reveal">
+                <!-- Populated dynamically via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. FREQUENTLY ASKED QUESTIONS (EXACTLY THREE QUESTIONS) -->
+    <section id="faq" class="py-20 lg:py-28 bg-white relative">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14 reveal">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-fcn-navy/5 text-fcn-navy font-display font-bold text-xs uppercase tracking-wider mb-4">
+                    <span class="w-2 h-2 rounded-full bg-fcn-yellow"></span>
+                    <span>Questions & Answers</span>
+                </div>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-fcn-navy">
+                    FREQUENTLY ASKED QUESTIONS
+                </h2>
+            </div>
+
+            <div class="space-y-4 reveal" id="faq-accordion">
+                <!-- FAQ 1 -->
+                <div class="border border-slate-200 rounded-2xl overflow-hidden bg-fcn-grey/50 transition-all">
+                    <button type="button" onclick="toggleFaq(1)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display font-bold text-lg text-fcn-navy hover:bg-fcn-grey transition-colors" aria-expanded="true">
+                        <span>1. What is FCN and who does it support?</span>
+                        <span id="faq-icon-1" class="w-8 h-8 rounded-full bg-fcn-navy text-white flex items-center justify-center shrink-0 transition-transform duration-300 rotate-45">
+                            <i class="fa-solid fa-plus text-sm"></i>
+                        </span>
+                    </button>
+                    <div id="faq-body-1" class="px-6 pb-6 text-slate-700 leading-relaxed border-t border-slate-200/60 pt-4">
+                        FCN is a South African-focused support and empowerment organisation dedicated to advocating for, supporting and empowering the neurodiverse community, fathers and families.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="border border-slate-200 rounded-2xl overflow-hidden bg-fcn-grey/50 transition-all">
+                    <button type="button" onclick="toggleFaq(2)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display font-bold text-lg text-fcn-navy hover:bg-fcn-grey transition-colors" aria-expanded="false">
+                        <span>2. How can I support or become involved with FCN?</span>
+                        <span id="faq-icon-2" class="w-8 h-8 rounded-full bg-fcn-navy text-white flex items-center justify-center shrink-0 transition-transform duration-300">
+                            <i class="fa-solid fa-plus text-sm"></i>
+                        </span>
+                    </button>
+                    <div id="faq-body-2" class="hidden px-6 pb-6 text-slate-700 leading-relaxed border-t border-slate-200/60 pt-4">
+                        You can support FCN through donations, partnerships, volunteering, community involvement and participation in its initiatives. Contact the organisation to discuss how you can contribute.
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="border border-slate-200 rounded-2xl overflow-hidden bg-fcn-grey/50 transition-all">
+                    <button type="button" onclick="toggleFaq(3)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display font-bold text-lg text-fcn-navy hover:bg-fcn-grey transition-colors" aria-expanded="false">
+                        <span>3. Can individuals and organisations outside South Africa support FCN?</span>
+                        <span id="faq-icon-3" class="w-8 h-8 rounded-full bg-fcn-navy text-white flex items-center justify-center shrink-0 transition-transform duration-300">
+                            <i class="fa-solid fa-plus text-sm"></i>
+                        </span>
+                    </button>
+                    <div id="faq-body-3" class="hidden px-6 pb-6 text-slate-700 leading-relaxed border-t border-slate-200/60 pt-4">
+                        Yes. FCN has global relevance and welcomes interest and support from international individuals, organisations and potential partners. International donation options should be made available through supported payment channels.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. CONTACT US – PREMIUM ENQUIRY FORM -->
+    <section id="contact" class="py-20 lg:py-28 bg-fcn-grey bg-hex-pattern relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-start">
+                <!-- Left Column: Direct Contact Details & WhatsApp -->
+                <div class="lg:col-span-5 space-y-8 reveal">
+                    <div>
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-fcn-navy/5 text-fcn-navy font-display font-bold text-xs uppercase tracking-wider mb-4">
+                            <span class="w-2 h-2 rounded-full bg-fcn-green"></span>
+                            <span>Connect With Us</span>
+                        </div>
+                        <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-fcn-navy leading-tight">
+                            LET'S START A CONVERSATION.
+                        </h2>
+                        <p class="text-slate-600 mt-4 text-lg leading-relaxed">
+                            Whether you are a father seeking support, a family looking for guidance, an organisation interested in collaboration or a donor wishing to make a difference, we would love to hear from you.
+                        </p>
+                    </div>
+
+                    <!-- Contact Info Cards -->
+                    <div class="space-y-4">
+                        <a href="tel:+27670443895" class="flex items-center gap-4 p-5 bg-white rounded-2xl border border-slate-200/80 shadow-sm hover:border-fcn-green transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-fcn-green/10 text-fcn-green flex items-center justify-center text-xl group-hover:bg-fcn-green group-hover:text-white transition-colors">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold uppercase tracking-wider text-slate-400">Phone</p>
+                                <p class="font-display font-bold text-lg text-fcn-navy">+27 67 044 3895</p>
+                            </div>
+                        </a>
+
+                        <a href="mailto:info@fcnza.org" class="flex items-center gap-4 p-5 bg-white rounded-2xl border border-slate-200/80 shadow-sm hover:border-fcn-orange transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-fcn-orange/10 text-fcn-orange flex items-center justify-center text-xl group-hover:bg-fcn-orange group-hover:text-white transition-colors">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold uppercase tracking-wider text-slate-400">Official Email</p>
+                                <p class="font-display font-bold text-lg text-fcn-navy">info@fcnza.org</p>
+                            </div>
+                        </a>
+
+                        <a href="https://fcn.appjuice.co.za/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-5 bg-white rounded-2xl border border-slate-200/80 shadow-sm hover:border-fcn-navy transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-fcn-navy/10 text-fcn-navy flex items-center justify-center text-xl group-hover:bg-fcn-navy group-hover:text-white transition-colors">
+                                <i class="fa-solid fa-globe"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold uppercase tracking-wider text-slate-400">Website</p>
+                                <p class="font-display font-bold text-lg text-fcn-navy">www.fcnza.org</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Prominent WhatsApp Contact Button -->
+                    <a href="https://wa.me/27670443895?text=Hello%20FCN%20Team%2C%20I%20would%20like%20to%20connect%20with%20Fathers%20of%20Children%20with%20Neurodiversity." target="_blank" rel="noopener noreferrer" class="w-full bg-[#25D366] hover:bg-[#20bd5a] text-white font-display font-extrabold py-4 px-6 rounded-2xl shadow-lg shadow-green-500/20 transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-3 text-base">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i>
+                        <span>CHAT WITH FCN ON WHATSAPP</span>
+                    </a>
+                </div>
+
+                <!-- Right Column: Premium Validated Contact Form -->
+                <div class="lg:col-span-7 reveal">
+                    <div class="bg-white rounded-3xl shadow-xl border border-slate-200/80 p-7 sm:p-10">
+                        <form id="fcn-contact-form" novalidate class="space-y-5">
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="contact-name" class="block text-xs font-bold uppercase tracking-wider text-fcn-navy mb-2">Full Name <span class="text-fcn-red">*</span></label>
+                                    <input type="text" id="contact-name" name="fullName" required placeholder="e.g. Thabo Mokoena" class="w-full px-4 py-3.5 rounded-xl border border-slate-300 focus:border-fcn-navy focus:outline-none text-sm">
+                                </div>
+                                <div>
+                                    <label for="contact-email" class="block text-xs font-bold uppercase tracking-wider text-fcn-navy mb-2">Email Address <span class="text-fcn-red">*</span></label>
+                                    <input type="email" id="contact-email" name="email" required placeholder="you@example.com" class="w-full px-4 py-3.5 rounded-xl border border-slate-300 focus:border-fcn-navy focus:outline-none text-sm">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="contact-phone" class="block text-xs font-bold uppercase tracking-wider text-fcn-navy mb-2">Phone Number <span class="text-fcn-red">*</span></label>
+                                    <input type="tel" id="contact-phone" name="phone" required placeholder="+27 00 000 0000" class="w-full px-4 py-3.5 rounded-xl border border-slate-300 focus:border-fcn-navy focus:outline-none text-sm">
+                                </div>
+                                <div>
+                                    <label for="contact-country" class="block text-xs font-bold uppercase tracking-wider text-fcn-navy mb-2">Country <span class="text-fcn-red">*</span></label>
+                                    <input type="text" id="contact-country" name="country" required value="South Africa" placeholder="Your Country" class="w-full px-4 py-3.5 rounded-xl border border-slate-300 focus:border-fcn-navy focus:outline-none text-sm">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="contact-org" class="block text-xs font-bold uppercase tracking-wider text-fcn-navy mb-2">Organisation Name <span class="text-slate-400 font-normal">(Optional)</span></label>
+                                    <input type="text" id="contact-org" name="organisation" placeholder="Company, School, or NPO" class="w-full px-4 py-3.5 rounded-xl border border-slate-300 focus:border-fcn-navy focus:outline-none text-sm">
+                                </div>
+                                <div>
+                                    <label for="contact-category" class="block text-xs font-bold uppercase tracking-wider text-fcn-navy mb-2">Enquiry Category <span class="text-fcn-red">*</span></label>
+                                    <select id="contact-category" name="category" required class="w-full px-4 py-3.5 rounded-xl border border-slate-300 focus:border-fcn-navy focus:outline-none text-sm bg-white">
+                                        <option value="General enquiry">General enquiry</option>
+                                        <option value="Father and family support">Father and family support</option>
+                                        <option value="Partnership opportunities">Partnership opportunities</option>
+                                        <option value="Sponsorship">Sponsorship</option>
+                                        <option value="Donations">Donations</option>
+                                        <option value="Volunteering">Volunteering</option>
+                                        <option value="Events and programmes">Events and programmes</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="contact-subject" class="block text-xs font-bold uppercase tracking-wider text-fcn-navy mb-2">Subject <span class="text-fcn-red">*</span></label>
+                                <input type="text" id="contact-subject" name="subject" required placeholder="How can we assist or collaborate?" class="w-full px-4 py-3.5 rounded-xl border border-slate-300 focus:border-fcn-navy focus:outline-none text-sm">
+                            </div>
+
+                            <div>
+                                <label for="contact-message" class="block text-xs font-bold uppercase tracking-wider text-fcn-navy mb-2">Message <span class="text-fcn-red">*</span></label>
+                                <textarea id="contact-message" name="message" rows="4" required placeholder="Share your message, enquiry, or support details..." class="w-full px-4 py-3.5 rounded-xl border border-slate-300 focus:border-fcn-navy focus:outline-none text-sm"></textarea>
+                            </div>
+
+                            <!-- POPIA Privacy Consent -->
+                            <div class="flex items-start gap-3">
+                                <input type="checkbox" id="popia-consent" required class="mt-1 w-4 h-4 accent-fcn-navy rounded">
+                                <label for="popia-consent" class="text-xs text-slate-600 leading-relaxed">
+                                    I consent to FCN – Fathers of Children with Neurodiversity processing my submitted details in accordance with South Africa's Protection of Personal Information Act (POPIA) solely to respond to my enquiry at <strong>info@fcnza.org</strong>.
+                                </label>
+                            </div>
+
+                            <button type="submit" class="w-full bg-fcn-navy hover:bg-fcn-navyLight text-white font-display font-extrabold py-4 px-6 rounded-xl shadow-lg transition-all flex items-center justify-center gap-3 text-base">
+                                <span>SUBMIT ENQUIRY</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 16. FOOTER -->
+    <footer class="bg-fcn-navyDark text-white border-t border-white/10">
+        <!-- Multi-Colour Mosaic Divider -->
+        <div class="w-full h-1.5 flex">
+            <div class="w-1/5 bg-fcn-greenBright"></div>
+            <div class="w-1/5 bg-fcn-yellow"></div>
+            <div class="w-1/5 bg-fcn-orange"></div>
+            <div class="w-1/5 bg-fcn-red"></div>
+            <div class="w-1/5 bg-fcn-navyLight"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+                <!-- Col 1: Brand & Registration -->
+                <div class="lg:col-span-5 space-y-5">
+                    <div class="flex items-center gap-3">
+                        <svg viewBox="0 0 100 100" class="w-12 h-12 shrink-0">
+                            <polygon points="35,8 50,17 50,34 35,43 20,34 20,17" fill="#22C55E"/>
+                            <polygon points="65,8 80,17 80,34 65,43 50,34 50,17" fill="#EAB308"/>
+                            <polygon points="20,34 35,43 35,60 20,69 5,60 5,43" fill="#F97316"/>
+                            <polygon points="50,34 65,43 65,60 50,69 35,60 35,43" fill="#132C54"/>
+                            <polygon points="80,34 95,43 95,60 80,69 65,60 65,43" fill="#DC2626"/>
+                            <polygon points="35,60 50,69 50,86 35,95 20,86 20,69" fill="#16A34A"/>
+                            <polygon points="65,60 80,69 80,86 65,95 50,86 50,69" fill="#F97316"/>
+                            <circle cx="50" cy="51.5" r="6" fill="#FFFFFF"/>
+                        </svg>
+                        <div>
+                            <span class="font-display font-extrabold text-2xl tracking-tight text-white block leading-none">FCN</span>
+                            <span class="text-xs text-slate-300 font-medium">Fathers of Children with Neurodiversity</span>
+                        </div>
+                    </div>
+
+                    <p class="text-slate-300 text-sm leading-relaxed max-w-md">
+                        Advocating for, supporting and empowering the neurodiverse community through education, inclusion, resources, opportunities and a supportive community of fathers and families.
+                    </p>
+
+                    <div class="bg-white/5 border border-white/10 rounded-2xl p-4 text-xs text-slate-300 space-y-1.5 max-w-sm">
+                        <p class="font-bold text-white">FCN – Fathers of Children with Neurodiversity</p>
+                        <p>NPO Registration: <span class="text-fcn-greenBright font-bold">318-731</span></p>
+                        <p>NPC Registration: <span class="text-fcn-yellow font-bold">2024/861631/08</span></p>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Navigation -->
+                <div class="lg:col-span-3 space-y-4">
+                    <h4 class="font-display font-bold text-sm uppercase tracking-wider text-fcn-yellow">Navigation</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-300">
+                        <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-white transition-colors">About FCN</a></li>
+                        <li><a href="#mission" class="hover:text-white transition-colors">Our Mission & Vision</a></li>
+                        <li><a href="#work" class="hover:text-white transition-colors">Our Work & Programmes</a></li>
+                        <li><a href="#partners" class="hover:text-white transition-colors">Partners & Collaborations</a></li>
+                        <li><a href="#impact" class="hover:text-white transition-colors">Our Impact</a></li>
+                        <li><a href="#stories" class="hover:text-white transition-colors">News & Stories</a></li>
+                        <li><a href="#contact" class="hover:text-white transition-colors">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Contact, Social & Donate -->
+                <div class="lg:col-span-4 space-y-5">
+                    <h4 class="font-display font-bold text-sm uppercase tracking-wider text-fcn-greenBright">Connect & Support</h4>
+                    <ul class="space-y-3 text-sm text-slate-300">
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-fcn-greenBright"></i>
+                            <a href="tel:+27670443895" class="hover:text-white">+27 67 044 3895</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope text-fcn-orange"></i>
+                            <a href="mailto:info@fcnza.org" class="hover:text-white">info@fcnza.org</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-globe text-fcn-yellow"></i>
+                            <a href="https://fcn.appjuice.co.za/" target="_blank" rel="noopener noreferrer" class="hover:text-white">www.fcnza.org</a>
+                        </li>
+                    </ul>
+
+                    <!-- Supplied Facebook Social Links -->
+                    <div class="pt-2">
+                        <p class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-3">Official Social Channels</p>
+                        <div class="flex items-center gap-3">
+                            <a href="https://www.facebook.com/share/1KrXobZ9iC/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="FCN Facebook Page" class="w-10 h-10 rounded-xl bg-white/10 hover:bg-blue-600 text-white flex items-center justify-center transition-colors">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+                            <a href="https://www.facebook.com/share/p/19k8iTWhJm/" target="_blank" rel="noopener noreferrer" aria-label="FCN Featured Facebook Post" class="w-10 h-10 rounded-xl bg-white/10 hover:bg-blue-600 text-white flex items-center justify-center transition-colors" title="FCN Community Post">
+                                <i class="fa-brands fa-facebook"></i>
+                            </a>
+                            <a href="https://wa.me/27670443895" target="_blank" rel="noopener noreferrer" aria-label="FCN WhatsApp" class="w-10 h-10 rounded-xl bg-white/10 hover:bg-[#25D366] text-white flex items-center justify-center transition-colors">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="pt-2">
+                        <a href="#donate" class="inline-flex items-center justify-center gap-2 bg-fcn-red hover:bg-red-700 text-white font-display font-bold text-sm px-6 py-3.5 rounded-xl shadow-lg transition-all w-full sm:w-auto">
+                            <i class="fa-solid fa-heart"></i>
+                            <span>DONATE TO FCN</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Legal & POPIA Bar -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+                <p>&copy; <span id="current-year"></span> FCN – Fathers of Children with Neurodiversity. All rights reserved.</p>
+                <div class="flex flex-wrap items-center gap-6">
+                    <button type="button" onclick="openPrivacyModal()" class="hover:text-white underline decoration-slate-600">Privacy & POPIA Policy</button>
+                    <span>NPO: 318-731 | NPC: 2024/861631/08</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Quick Action -->
+    <a href="https://wa.me/27670443895?text=Hello%20FCN%20Team%2C%20I%20visited%20your%20website%20and%20would%20like%20to%20get%20in%20touch." target="_blank" rel="noopener noreferrer" aria-label="Contact FCN on WhatsApp" class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white shadow-2xl flex items-center justify-center text-2xl transition-transform hover:scale-110">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- SYSTEM NOTIFICATION / MESSAGE BOX (Replaces alert() per strict guidelines) -->
+    <div id="message-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-fcn-navy/80 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-7 sm:p-8 shadow-2xl border border-slate-200 relative animate-fadeIn">
+            <button type="button" onclick="closeMessageModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-fcn-grey hover:bg-slate-200 text-fcn-navy flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div id="msg-modal-icon" class="w-14 h-14 rounded-2xl bg-fcn-navy/10 text-fcn-navy flex items-center justify-center text-2xl mb-4">
+                <i class="fa-solid fa-circle-info"></i>
+            </div>
+            <h3 id="msg-modal-title" class="font-display font-extrabold text-2xl text-fcn-navy mb-2">Notice</h3>
+            <div id="msg-modal-body" class="text-slate-600 text-sm leading-relaxed space-y-3 mb-6"></div>
+            <div id="msg-modal-actions" class="flex flex-wrap gap-3 justify-end">
+                <button type="button" onclick="closeMessageModal()" class="px-6 py-3 rounded-xl bg-fcn-navy text-white font-display font-bold text-sm">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FCN EASY CONTENT & MEDIA MANAGER MODAL (Allows FCN to update partners, photos/videos, testimonies & stories without rebuilding) -->
+    <div id="manage-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-fcn-navy/80 backdrop-blur-sm p-4 overflow-y-auto">
+        <div class="bg-white rounded-3xl max-w-3xl w-full p-6 sm:p-8 shadow-2xl border border-slate-200 my-8 max-h-[90vh] overflow-y-auto">
+            <div class="flex items-center justify-between pb-4 border-b border-slate-200 mb-6">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-fcn-green">FCN Self-Service Content Studio</span>
+                    <h3 class="font-display font-extrabold text-2xl text-fcn-navy">Update Website Content & Media</h3>
+                </div>
+                <button type="button" onclick="toggleManageModal()" class="w-10 h-10 rounded-full bg-fcn-grey hover:bg-slate-200 text-fcn-navy flex items-center justify-center">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Studio Tabs -->
+            <div class="flex flex-wrap gap-2 mb-6">
+                <button type="button" onclick="switchStudioTab('partners')" id="studio-tab-partners" class="studio-tab px-4 py-2 rounded-xl text-xs font-bold bg-fcn-navy text-white">Partners & Logos</button>
+                <button type="button" onclick="switchStudioTab('media')" id="studio-tab-media" class="studio-tab px-4 py-2 rounded-xl text-xs font-bold bg-fcn-grey text-fcn-navy">Impact Photos & Videos</button>
+                <button type="button" onclick="switchStudioTab('testimonials')" id="studio-tab-testimonials" class="studio-tab px-4 py-2 rounded-xl text-xs font-bold bg-fcn-grey text-fcn-navy">Approved Testimonies</button>
+                <button type="button" onclick="switchStudioTab('stories')" id="studio-tab-stories" class="studio-tab px-4 py-2 rounded-xl text-xs font-bold bg-fcn-grey text-fcn-navy">News & Events</button>
+                <button type="button" onclick="switchStudioTab('gateways')" id="studio-tab-gateways" class="studio-tab px-4 py-2 rounded-xl text-xs font-bold bg-fcn-grey text-fcn-navy">Payment Gateway Links</button>
+            </div>
+
+            <!-- Studio Panel: Add Partner -->
+            <div id="studio-panel-partners" class="studio-panel space-y-4">
+                <p class="text-xs text-slate-600">Add an official FCN partner, sponsor, or collaborating institution. Only publish approved partner names and logos.</p>
+                <form onsubmit="handleAddPartner(event)" class="grid sm:grid-cols-2 gap-4 bg-fcn-grey p-5 rounded-2xl">
+                    <input type="text" id="new-partner-name" required placeholder="Partner Organisation Name" class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                    <input type="url" id="new-partner-logo" placeholder="Logo Image URL (optional)" class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                    <input type="text" id="new-partner-desc" required placeholder="Brief Collaboration Description" class="sm:col-span-2 px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                    <button type="submit" class="sm:col-span-2 bg-fcn-green text-white font-display font-bold py-3 rounded-xl text-sm">Add Partner to Gallery</button>
+                </form>
+                <div id="manage-partners-list" class="space-y-2 pt-2"></div>
+            </div>
+
+            <!-- Studio Panel: Add Impact Photo/Video -->
+            <div id="studio-panel-media" class="studio-panel hidden space-y-4">
+                <p class="text-xs text-slate-600">Publish new photographs or video highlights from FCN community activities, workshops, or awareness campaigns.</p>
+                <form onsubmit="handleAddMedia(event)" class="grid sm:grid-cols-2 gap-4 bg-fcn-grey p-5 rounded-2xl">
+                    <input type="text" id="new-media-title" required placeholder="Activity / Event Title" class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                    <select id="new-media-category" class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                        <option value="Community engagement">Community engagement</option>
+                        <option value="Awareness campaigns">Awareness campaigns</option>
+                        <option value="Father and family support">Father and family support</option>
+                        <option value="Educational programmes">Educational programmes</option>
+                        <option value="Workshops and events">Workshops and events</option>
+                        <option value="Fundraising initiatives">Fundraising initiatives</option>
+                    </select>
+                    <input type="url" id="new-media-image" required placeholder="Photograph URL (https://...)" class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                    <input type="url" id="new-media-video" placeholder="Optional Video Link (Facebook/YouTube)" class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                    <textarea id="new-media-desc" required rows="2" placeholder="Description of activity..." class="sm:col-span-2 px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white"></textarea>
+                    <button type="submit" class="sm:col-span-2 bg-fcn-navy text-white font-display font-bold py-3 rounded-xl text-sm">Publish to Impact Gallery</button>
+                </form>
+            </div>
+
+            <!-- Studio Panel: Add Testimony -->
+            <div id="studio-panel-testimonials" class="studio-panel hidden space-y-4">
+                <p class="text-xs text-slate-600">Publish verified testimonies only after obtaining explicit written permission from the individual or family involved.</p>
+                <form onsubmit="handleAddTestimony(event)" class="grid sm:grid-cols-2 gap-4 bg-fcn-grey p-5 rounded-2xl">
+                    <input type="text" id="new-test-name" required placeholder="Contributor Name / Role (e.g. Father, Johannesburg)" class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                    <input type="url" id="new-test-photo" placeholder="Approved Photo URL (optional)" class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                    <textarea id="new-test-quote" required rows="3" placeholder="Approved quote..." class="sm:col-span-2 px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white"></textarea>
+                    <label class="sm:col-span-2 flex items-center gap-2 text-xs text-fcn-navy font-semibold">
+                        <input type="checkbox" required class="accent-fcn-green">
+                        <span>I confirm FCN has obtained documented consent to publish this testimony.</span>
+                    </label>
+                    <button type="submit" class="sm:col-span-2 bg-fcn-orange text-white font-display font-bold py-3 rounded-xl text-sm">Publish Approved Testimony</button>
+                </form>
+            </div>
+
+            <!-- Studio Panel: Add News / Story / Event -->
+            <div id="studio-panel-stories" class="studio-panel hidden space-y-4">
+                <p class="text-xs text-slate-600">Publish upcoming events, educational articles, fundraising announcements, or partner activities.</p>
+                <form onsubmit="handleAddStory(event)" class="grid sm:grid-cols-2 gap-4 bg-fcn-grey p-5 rounded-2xl">
+                    <input type="text" id="new-story-title" required placeholder="Headline / Event Name" class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                    <select id="new-story-tag" class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                        <option value="Upcoming Event">Upcoming Event</option>
+                        <option value="Community Activity">Community Activity</option>
+                        <option value="Awareness Campaign">Awareness Campaign</option>
+                        <option value="Educational Article">Educational Article</option>
+                        <option value="Fundraising Announcement">Fundraising Announcement</option>
+                    </select>
+                    <input type="text" id="new-story-date" required placeholder="Date (e.g. 2026)" class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                    <input type="url" id="new-story-img" placeholder="Cover Image URL (optional)" class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                    <textarea id="new-story-desc" required rows="3" placeholder="Summary and full details..." class="sm:col-span-2 px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white"></textarea>
+                    <button type="submit" class="sm:col-span-2 bg-fcn-green text-white font-display font-bold py-3 rounded-xl text-sm">Publish News / Event</button>
+                </form>
+            </div>
+
+            <!-- Studio Panel: Configure Live Payment Gateway URLs -->
+            <div id="studio-panel-gateways" class="studio-panel hidden space-y-4">
+                <p class="text-xs text-slate-600">Connect FCN's verified South African payment gateway checkout URL (e.g. PayFast / Yoco / Ozow / SnapScan) and International PayPal / Stripe checkout URL.</p>
+                <form onsubmit="handleSaveGateways(event)" class="space-y-4 bg-fcn-grey p-5 rounded-2xl">
+                    <div>
+                        <label class="block text-xs font-bold text-fcn-navy mb-1">South African Payment Gateway Checkout URL (ZAR)</label>
+                        <input type="url" id="cfg-sa-gateway" placeholder="https://www.payfast.co.za/eng/process?..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-fcn-navy mb-1">International Payment Gateway Checkout URL (PayPal / USD / GBP / EUR)</label>
+                        <input type="url" id="cfg-intl-gateway" placeholder="https://www.paypal.com/donate/?hosted_button_id=..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                    </div>
+                    <button type="submit" class="bg-fcn-navy text-white font-display font-bold py-3 px-6 rounded-xl text-sm">Save Payment Gateway Links</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Application Logic -->
+    <script>
+        // Set Current Year
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Mobile Navigation Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        function closeMobileMenu() {
+            mobileMenu.classList.add('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        }
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            mobileMenu.classList.toggle('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', String(isHidden));
+        });
+
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', closeMobileMenu);
+        });
+
+        // Scroll Reveal Observer
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.12 });
+
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+        // Modal Helper Functions (Replaces alert() completely)
+        function showMessageModal(title, htmlContent, iconClass = 'fa-circle-info', actionsHtml = '') {
+            document.getElementById('msg-modal-title').textContent = title;
+            document.getElementById('msg-modal-body').innerHTML = htmlContent;
+            document.getElementById('msg-modal-icon').innerHTML = `<i class="fa-solid ${iconClass}"></i>`;
+            document.getElementById('msg-modal-actions').innerHTML = actionsHtml || `
+                <button type="button" onclick="closeMessageModal()" class="px-6 py-3 rounded-xl bg-fcn-navy text-white font-display font-bold text-sm">Close</button>
+            `;
+            const modal = document.getElementById('message-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeMessageModal() {
+            const modal = document.getElementById('message-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Clipboard Helper using document.execCommand('copy')
+        function copyText(text, label) {
+            const tempInput = document.createElement('input');
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showMessageModal(
+                    `${label} Copied`,
+                    `<p>The <strong>${label}</strong> (<code class="bg-fcn-grey px-2 py-1 rounded font-mono font-bold text-fcn-navy">${text}</code>) has been copied to your clipboard.</p>`,
+                    'fa-check'
+                );
+            } catch (err) {
+                showMessageModal(label, `<p>Please copy manually: <strong>${text}</strong></p>`, 'fa-copy');
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        // FAQ Accordion Logic (3 Official Questions)
+        function toggleFaq(index) {
+            for (let i = 1; i <= 3; i++) {
+                const body = document.getElementById(`faq-body-${i}`);
+                const icon = document.getElementById(`faq-icon-${i}`);
+                if (i === index) {
+                    const isHidden = body.classList.contains('hidden');
+                    body.classList.toggle('hidden');
+                    icon.classList.toggle('rotate-45', isHidden);
+                } else {
+                    body.classList.add('hidden');
+                    icon.classList.remove('rotate-45');
+                }
+            }
+        }
+
+        // Donation Pathway Switcher & Amount Controls
+        let selectedIntlCurr = 'USD';
+        let selectedIntlSym = '$';
+
+        function switchDonationTab(pathway) {
+            const tabSa = document.getElementById('tab-sa');
+            const tabIntl = document.getElementById('tab-intl');
+            const panelSa = document.getElementById('panel-sa');
+            const panelIntl = document.getElementById('panel-intl');
+
+            if (pathway === 'sa') {
+                tabSa.className = "flex-1 sm:max-w-xs py-4 px-6 rounded-2xl font-display font-bold text-sm sm:text-base flex items-center justify-center gap-3 bg-fcn-green text-white shadow-lg shadow-fcn-green/30 transition-all border-2 border-fcn-greenBright";
+                tabIntl.className = "flex-1 sm:max-w-xs py-4 px-6 rounded-2xl font-display font-bold text-sm sm:text-base flex items-center justify-center gap-3 bg-white/10 text-white hover:bg-white/20 transition-all border-2 border-white/20";
+                panelSa.classList.remove('hidden');
+                panelIntl.classList.add('hidden');
+            } else {
+                tabIntl.className = "flex-1 sm:max-w-xs py-4 px-6 rounded-2xl font-display font-bold text-sm sm:text-base flex items-center justify-center gap-3 bg-fcn-orange text-white shadow-lg shadow-fcn-orange/30 transition-all border-2 border-yellow-300";
+                tabSa.className = "flex-1 sm:max-w-xs py-4 px-6 rounded-2xl font-display font-bold text-sm sm:text-base flex items-center justify-center gap-3 bg-white/10 text-white hover:bg-white/20 transition-all border-2 border-white/20";
+                panelIntl.classList.remove('hidden');
+                panelSa.classList.add('hidden');
+            }
+        }
+
+        function selectZarAmount(amount, btn) {
+            document.getElementById('custom-zar-input').value = amount;
+            document.querySelectorAll('.zar-btn').forEach(b => {
+                b.className = "zar-btn py-3.5 px-4 rounded-xl border-2 border-slate-200 hover:border-fcn-green font-display font-bold text-lg text-fcn-navy transition-all";
+            });
+            btn.className = "zar-btn py-3.5 px-4 rounded-xl border-2 border-fcn-green bg-fcn-green/10 font-display font-bold text-lg text-fcn-green transition-all";
+        }
+
+        function focusCustomZar(btn) {
+            document.querySelectorAll('.zar-btn').forEach(b => {
+                b.className = "zar-btn py-3.5 px-4 rounded-xl border-2 border-slate-200 hover:border-fcn-green font-display font-bold text-lg text-fcn-navy transition-all";
+            });
+            btn.className = "zar-btn py-3.5 px-4 rounded-xl border-2 border-fcn-green bg-fcn-green/10 font-display font-bold text-sm text-fcn-green transition-all";
+            const input = document.getElementById('custom-zar-input');
+            input.value = '';
+            input.focus();
+        }
+
+        function selectIntlCurrency(code, sym, btn) {
+            selectedIntlCurr = code;
+            selectedIntlSym = sym;
+            document.querySelectorAll('.curr-btn').forEach(b => {
+                b.className = "curr-btn px-3.5 py-1.5 rounded-lg font-display font-bold text-xs text-fcn-navy transition-all";
+            });
+            btn.className = "curr-btn px-3.5 py-1.5 rounded-lg font-display font-bold text-xs bg-fcn-navy text-white transition-all";
+            document.querySelectorAll('.curr-sym').forEach(s => s.textContent = sym);
+            document.getElementById('intl-curr-label').textContent = code;
+            document.getElementById('intl-input-sym').textContent = sym;
+        }
+
+        function selectIntlAmount(amount, btn) {
+            document.getElementById('custom-intl-input').value = amount;
+            document.querySelectorAll('.intl-amt-btn').forEach(b => {
+                b.className = "intl-amt-btn py-3.5 px-4 rounded-xl border-2 border-slate-200 hover:border-fcn-orange font-display font-bold text-lg text-fcn-navy transition-all";
+            });
+            btn.className = "intl-amt-btn py-3.5 px-4 rounded-xl border-2 border-fcn-orange bg-fcn-orange/10 font-display font-bold text-lg text-fcn-orange transition-all";
+        }
+
+        function toggleReceiptFields(type) {
+            const check = document.getElementById(`${type}-receipt-check`);
+            const fields = document.getElementById(`${type}-receipt-fields`);
+            fields.classList.toggle('hidden', !check.checked);
+        }
+
+        // Honest Payment Gateway Integration (Never simulates fake transactions or fake confirmations)
+        function initiateDonationGateway(region) {
+            const gateways = JSON.parse(localStorage.getItem('fcn_gateways') || '{}');
+            if (region === 'SA') {
+                const amount = document.getElementById('custom-zar-input').value || 250;
+                if (gateways.saUrl) {
+                    window.open(gateways.saUrl, '_blank', 'noopener,noreferrer');
+                    return;
+                }
+                showMessageModal(
+                    'South African Online Donation (R' + amount + ')',
+                    `<p>To protect donors and ensure all funds go exclusively to FCN's verified accounts, online card/Instant EFT checkout redirects directly to FCN's authorised South African payment gateway once connected in the Content Studio.</p>
+                     <div class="bg-fcn-grey p-4 rounded-2xl border border-slate-200 text-xs space-y-1">
+                        <p class="font-bold text-fcn-navy">Immediate Verified Option — Direct FNB EFT:</p>
+                        <p>Bank: <strong>FNB (Gold Business Account)</strong></p>
+                        <p>Account Number: <strong>63148460156</strong> | Branch Code: <strong>210636</strong></p>
+                        <p>Amount: <strong>R${amount}</strong></p>
+                     </div>`,
+                    'fa-shield-halved',
+                    `<button type="button" onclick="copyText('63148460156', 'FNB Account Number')" class="px-5 py-2.5 rounded-xl bg-fcn-green text-white font-display font-bold text-xs">Copy FNB Account Number</button>
+                     <button type="button" onclick="closeMessageModal()" class="px-5 py-2.5 rounded-xl bg-fcn-navy text-white font-display font-bold text-xs">Close</button>`
+                );
+            } else {
+                const amount = document.getElementById('custom-intl-input').value || 50;
+                if (gateways.intlUrl) {
+                    window.open(gateways.intlUrl, '_blank', 'noopener,noreferrer');
+                    return;
+                }
+                showMessageModal(
+                    `International Donation (${selectedIntlSym}${amount} ${selectedIntlCurr})`,
+                    `<p>International online checkout connects directly to FCN's authorised international PayPal / payment gateway once linked by FCN administrators.</p>
+                     <div class="bg-fcn-grey p-4 rounded-2xl border border-slate-200 text-xs space-y-1">
+                        <p class="font-bold text-fcn-navy">Immediate Verified Option — International SWIFT Wire:</p>
+                        <p>Beneficiary: <strong>FCN – Fathers of Children with Neurodiversity (NPO 318-731)</strong></p>
+                        <p>Bank: <strong>First National Bank (FNB)</strong> | SWIFT: <strong>FIRNZAJJ</strong></p>
+                        <p>Account Number: <strong>63148460156</strong> | Branch: <strong>Cradlestone Mall (210636)</strong></p>
+                     </div>`,
+                    'fa-globe',
+                    `<button type="button" onclick="copyText('FIRNZAJJ', 'SWIFT Code')" class="px-5 py-2.5 rounded-xl bg-fcn-orange text-white font-display font-bold text-xs">Copy SWIFT Code</button>
+                     <button type="button" onclick="closeMessageModal()" class="px-5 py-2.5 rounded-xl bg-fcn-navy text-white font-display font-bold text-xs">Close</button>`
+                );
+            }
+        }
+
+        // Preselect Contact Enquiry Category
+        function preselectEnquiry(category) {
+            const select = document.getElementById('contact-category');
+            if (select) {
+                select.value = category;
+            }
+        }
+
+        // Contact Form Validation & Submission to info@fcnza.org
+        document.getElementById('fcn-contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('contact-name').value.trim();
+            const email = document.getElementById('contact-email').value.trim();
+            const phone = document.getElementById('contact-phone').value.trim();
+            const country = document.getElementById('contact-country').value.trim();
+            const org = document.getElementById('contact-org').value.trim();
+            const category = document.getElementById('contact-category').value;
+            const subject = document.getElementById('contact-subject').value.trim();
+            const message = document.getElementById('contact-message').value.trim();
+            const consent = document.getElementById('popia-consent').checked;
+
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (!name || !emailRegex.test(email) || !phone || !country || !subject || !message || !consent) {
+                showMessageModal(
+                    'Please Complete Required Fields',
+                    '<p>Please ensure your full name, a valid email address, phone number, country, subject, message, and POPIA consent checkbox are completed before submitting.</p>',
+                    'fa-triangle-exclamation'
+                );
+                return;
+            }
+
+            const mailBody = encodeURIComponent(
+                `Full Name: ${name}\n` +
+                `Email: ${email}\n` +
+                `Phone: ${phone}\n` +
+                `Country: ${country}\n` +
+                `Organisation: ${org || 'N/A'}\n` +
+                `Category: ${category}\n\n` +
+                `Message:\n${message}`
+            );
+            const mailtoHref = `mailto:info@fcnza.org?subject=${encodeURIComponent(`[FCN Website - ${category}] ${subject}`)}&body=${mailBody}`;
+
+            showMessageModal(
+                'Enquiry Ready for FCN',
+                `<p>Thank you, <strong>${name}</strong>. Your enquiry under <strong>${category}</strong> has been prepared for FCN's official inbox (<strong>info@fcnza.org</strong>).</p>
+                 <p>Click below to send immediately via your email client, or connect directly with our team on WhatsApp.</p>`,
+                'fa-paper-plane',
+                `<a href="${mailtoHref}" class="px-5 py-3 rounded-xl bg-fcn-green text-white font-display font-bold text-xs flex items-center gap-2"><i class="fa-solid fa-envelope"></i> Send to info@fcnza.org</a>
+                 <a href="https://wa.me/27670443895?text=${encodeURIComponent(`Hello FCN, my name is ${name}. Enquiry (${category}): ${subject}`)}" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-[#25D366] text-white font-display font-bold text-xs flex items-center gap-2"><i class="fa-brands fa-whatsapp"></i> Send via WhatsApp</a>`
+            );
+        });
+
+        // Privacy & POPIA Policy Modal
+        function openPrivacyModal() {
+            showMessageModal(
+                'Privacy & POPIA Compliance Notice',
+                `<p><strong>FCN – Fathers of Children with Neurodiversity</strong> (NPO 318-731 | NPC 2024/861631/08) respects your privacy and complies with South Africa's Protection of Personal Information Act (POPIA).</p>
+                 <p>Personal information submitted through our enquiry forms or donation acknowledgement requests is used strictly to respond to your enquiry, issue receipts, or coordinate requested support. We never sell or distribute personal data to third parties.</p>
+                 <p>For data enquiries, contact <a href="mailto:info@fcnza.org" class="text-fcn-green font-bold underline">info@fcnza.org</a>.</p>`,
+                'fa-shield-halved'
+            );
+        }
+
+        // =========================================================================
+        // SELF-SERVICE CONTENT MANAGEMENT SYSTEM (Partners, Impact Media, Testimonies, Stories)
+        // Ensures zero fabricated partners, zero fabricated achievements, and clearly labelled placeholders
+        // =========================================================================
+
+        const defaultPartners = [
+            {
+                id: 'slot-1',
+                name: 'Corporate CSI Partners',
+                logo: '',
+                desc: 'Open partner slot for corporate social investment sponsors supporting neurodiversity employment & transition workshops.',
+                isSlot: true
+            },
+            {
+                id: 'slot-2',
+                name: 'Educational & Therapy Institutions',
+                logo: '',
+                desc: 'Open partner slot for schools, occupational therapists, and specialists collaborating with FCN families.',
+                isSlot: true
+            },
+            {
+                id: 'slot-3',
+                name: 'Community & NPO Allies',
+                logo: '',
+                desc: 'Open partner slot for grassroots South African organisations driving community inclusion and awareness.',
+                isSlot: true
+            },
+            {
+                id: 'slot-4',
+                name: 'International Foundations',
+                logo: '',
+                desc: 'Open partner slot for global donors and neurodiversity advocacy partners supporting South African families.',
+                isSlot: true
+            }
+        ];
+
+        const defaultImpactActivities = [
+            {
+                id: 'imp-1',
+                title: 'Father & Family Peer Support Circles',
+                category: 'Father and family support',
+                image: 'https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=80',
+                videoUrl: 'https://www.facebook.com/share/1KrXobZ9iC/?mibextid=wwXIfr',
+                desc: 'Creating safe, judgement-free spaces where fathers and caregivers share lived experiences, listen, and support one another.'
+            },
+            {
+                id: 'imp-2',
+                title: 'Neurodiversity Community Awareness',
+                category: 'Awareness campaigns',
+                image: 'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80',
+                videoUrl: 'https://www.facebook.com/share/p/19k8iTWhJm/',
+                desc: 'Grassroots advocacy and community engagement designed to replace stigma with understanding, acceptance, and inclusion.'
+            },
+            {
+                id: 'imp-3',
+                title: 'Transition to Adulthood & Skills Workshops',
+                category: 'Educational programmes',
+                image: 'https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80',
+                videoUrl: '',
+                desc: 'Structured workshops and resource linkages helping neurodiverse youth build practical life skills and workplace readiness.'
+            },
+            {
+                id: 'imp-4',
+                title: 'Family Resource & Professional Navigation',
+                category: 'Community engagement',
+                image: 'https://images.unsplash.com/photo-1542037104857-ffbb0b9155fb?auto=format&fit=crop&w=800&q=80',
+                videoUrl: '',
+                desc: 'Connecting South African families with vetted educational, therapeutic, and community support resources.'
+            },
+            {
+                id: 'imp-5',
+                title: 'Community Workshops & Outreach Events',
+                category: 'Workshops and events',
+                image: 'https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=800&q=80',
+                videoUrl: '',
+                desc: 'Collaborative sessions bringing parents, educators, and local leaders together to build inclusive neighbourhoods.'
+            },
+            {
+                id: 'imp-6',
+                title: 'Programmes Sustainability & Fundraising',
+                category: 'Fundraising initiatives',
+                image: 'https://images.unsplash.com/photo-1531983412531-1f49a365ffed?auto=format&fit=crop&w=800&q=80',
+                videoUrl: '',
+                desc: 'Mobilising local and international contributions to expand free support programmes for neurodiverse individuals and families.'
+            }
+        ];
+
+        // Clearly labelled testimonial placeholders per instruction until FCN supplies approved stories
+        const defaultTestimonials = [
+            {
+                id: 'test-1',
+                name: 'South African Father — Approved Story Slot',
+                role: 'Awaiting FCN Verified Father Testimony',
+                quote: '[Testimonial Placeholder — Awaiting FCN-approved story and consent] Space reserved for an authentic South African father sharing his experience finding solidarity and guidance through FCN.',
+                photo: '',
+                isPlaceholder: true
+            },
+            {
+                id: 'test-2',
+                name: 'South African Family — Approved Story Slot',
+                role: 'Awaiting FCN Verified Family Testimony',
+                quote: '[Testimonial Placeholder — Awaiting FCN-approved story and consent] Space reserved for a South African family reflecting on navigating resources, education, and community support with FCN.',
+                photo: '',
+                isPlaceholder: true
+            },
+            {
+                id: 'test-3',
+                name: 'Community Supporter — Approved Story Slot',
+                role: 'Awaiting FCN Verified Advocate Testimony',
+                quote: '[Testimonial Placeholder — Awaiting FCN-approved story and consent] Space reserved for a community partner or neurodiversity advocate sharing how collaboration drives inclusion.',
+                photo: '',
+                isPlaceholder: true
+            }
+        ];
+
+        const defaultStories = [
+            {
+                id: 'story-1',
+                title: 'Building a Resilient Tribe for Fathers of Neurodiverse Children',
+                tag: 'Community Activity',
+                date: 'FCN Initiative',
+                image: 'https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=80',
+                summary: 'How FCN brings fathers together across South Africa to break silence, share practical wisdom, and champion their children’s futures.',
+                fullText: 'Founded by a tribe of fathers of neurodiverse children, FCN provides a dedicated environment where fathers are heard, supported, and equipped to advocate actively for their families and communities.'
+            },
+            {
+                id: 'story-2',
+                title: 'Pathways Toward Sustainable Adulthood & Workplace Inclusion',
+                tag: 'Educational Article',
+                date: 'FCN Programme Focus',
+                image: 'https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80',
+                summary: 'Exploring structured workshops and community partnerships that prepare neurodiverse youth for meaningful independence.',
+                fullText: 'Transitioning from school into adulthood requires coordinated community support. FCN works to foster independence, life skills, and inclusive job-market pathways.'
+            },
+            {
+                id: 'story-3',
+                title: 'Follow FCN’s Latest Community Outreach on Facebook',
+                tag: 'Awareness Campaign',
+                date: 'Live Updates',
+                image: 'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80',
+                summary: 'Stay up to date with FCN’s latest community engagements, awareness posts, and upcoming gatherings via our official Facebook channel.',
+                fullText: 'Visit FCN’s official Facebook page (https://www.facebook.com/share/1KrXobZ9iC/?mibextid=wwXIfr) to view recent community highlights and connect with upcoming events.'
+            }
+        ];
+
+        // Load Data from LocalStorage or Defaults
+        function getStoredData(key, fallback) {
+            try {
+                const raw = localStorage.getItem(key);
+                return raw ? JSON.parse(raw) : fallback;
+            } catch (e) {
+                return fallback;
+            }
+        }
+
+        function saveStoredData(key, data) {
+            try {
+                localStorage.setItem(key, JSON.stringify(data));
+            } catch (e) {}
+        }
+
+        // Render Partners
+        function renderPartners() {
+            const partners = getStoredData('fcn_partners', defaultPartners);
+            const grid = document.getElementById('partners-grid');
+            const manageList = document.getElementById('manage-partners-list');
+
+            grid.innerHTML = partners.map(p => `
+                <div class="bg-fcn-grey/70 hover:bg-white rounded-3xl p-6 border ${p.isSlot ? 'border-dashed border-slate-300' : 'border-slate-200 shadow-sm'} transition-all duration-300 flex flex-col justify-between group hover:shadow-xl">
+                    <div>
+                        <div class="h-24 rounded-2xl bg-white border border-slate-200/80 flex items-center justify-center p-4 mb-5 overflow-hidden">
+                            ${p.logo 
+                                ? `<img src="${p.logo}" alt="${p.name} logo" class="max-h-16 max-w-full object-contain" onerror="this.style.display='none'">` 
+                                : `<div class="text-center">
+                                     <div class="w-10 h-10 mx-auto hex-clip bg-fcn-navy/10 text-fcn-navy flex items-center justify-center mb-1">
+                                        <i class="fa-solid ${p.isSlot ? 'fa-plus' : 'fa-handshake'} text-sm"></i>
+                                     </div>
+                                     <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">${p.isSlot ? 'Partner Logo Slot' : p.name}</span>
+                                   </div>`
+                            }
+                        </div>
+                        <h3 class="font-display font-bold text-base text-fcn-navy group-hover:text-fcn-green transition-colors">${p.name}</h3>
+                        <p class="text-xs text-slate-600 mt-2 leading-relaxed">${p.desc}</p>
+                    </div>
+                    ${p.isSlot ? `<a href="#contact" onclick="preselectEnquiry('Partnership opportunities')" class="mt-4 inline-flex items-center gap-1.5 text-xs font-bold text-fcn-navy hover:text-fcn-green"><span>Claim Partner Slot</span><i class="fa-solid fa-arrow-right"></i></a>` : ''}
+                </div>
+            `).join('');
+
+            if (manageList) {
+                manageList.innerHTML = partners.map((p, idx) => `
+                    <div class="flex items-center justify-between p-3 bg-white border border-slate-200 rounded-xl text-xs">
+                        <span class="font-bold text-fcn-navy">${p.name}</span>
+                        <button type="button" onclick="removePartner(${idx})" class="text-fcn-red hover:underline font-semibold">Remove</button>
+                    </div>
+                `).join('');
+            }
+        }
+
+        function handleAddPartner(e) {
+            e.preventDefault();
+            const partners = getStoredData('fcn_partners', defaultPartners);
+            partners.unshift({
+                id: 'partner-' + Date.now(),
+                name: document.getElementById('new-partner-name').value.trim(),
+                logo: document.getElementById('new-partner-logo').value.trim(),
+                desc: document.getElementById('new-partner-desc').value.trim(),
+                isSlot: false
+            });
+            saveStoredData('fcn_partners', partners);
+            renderPartners();
+            e.target.reset();
+        }
+
+        function removePartner(idx) {
+            const partners = getStoredData('fcn_partners', defaultPartners);
+            partners.splice(idx, 1);
+            saveStoredData('fcn_partners', partners);
+            renderPartners();
+        }
+
+        // Render Impact Gallery
+        let activeImpactFilter = 'all';
+        function renderImpact() {
+            const items = getStoredData('fcn_impact', defaultImpactActivities);
+            const filtered = activeImpactFilter === 'all' ? items : items.filter(i => i.category === activeImpactFilter);
+            const gallery = document.getElementById('impact-gallery');
+
+            gallery.innerHTML = filtered.map(item => `
+                <div class="bg-white rounded-3xl overflow-hidden shadow-md border border-slate-200/80 flex flex-col group hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="${item.image}" alt="${item.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/800x500/0B1D3A/FFFFFF?text=FCN+Community+Impact'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-fcn-navy/80 via-transparent to-transparent"></div>
+                        <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-fcn-navy/90 text-white font-display font-bold text-[11px] backdrop-blur-sm">
+                            ${item.category}
+                        </span>
+                        ${item.videoUrl ? `
+                            <a href="${item.videoUrl}" target="_blank" rel="noopener noreferrer" class="absolute bottom-4 right-4 w-11 h-11 rounded-full bg-fcn-red text-white flex items-center justify-center shadow-lg hover:scale-110 transition-transform" title="Watch Activity Highlight">
+                                <i class="fa-solid fa-play text-sm ml-0.5"></i>
+                            </a>
+                        ` : ''}
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-display font-bold text-lg text-fcn-navy group-hover:text-fcn-green transition-colors">${item.title}</h3>
+                            <p class="text-slate-600 text-sm mt-2 leading-relaxed">${item.desc}</p>
+                        </div>
+                        ${item.videoUrl ? `
+                            <a href="${item.videoUrl}" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-2 text-xs font-display font-bold text-fcn-red hover:underline">
+                                <span>View Activity Post / Video</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        ` : ''}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        document.querySelectorAll('.impact-filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.impact-filter-btn').forEach(b => {
+                    b.className = "impact-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-fcn-navy hover:bg-fcn-navy/10 border border-slate-200 transition-all";
+                });
+                btn.className = "impact-filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-display font-bold bg-fcn-navy text-white transition-all";
+                activeImpactFilter = btn.dataset.filter;
+                renderImpact();
+            });
+        });
+
+        function handleAddMedia(e) {
+            e.preventDefault();
+            const items = getStoredData('fcn_impact', defaultImpactActivities);
+            items.unshift({
+                id: 'imp-' + Date.now(),
+                title: document.getElementById('new-media-title').value.trim(),
+                category: document.getElementById('new-media-category').value,
+                image: document.getElementById('new-media-image').value.trim(),
+                videoUrl: document.getElementById('new-media-video').value.trim(),
+                desc: document.getElementById('new-media-desc').value.trim()
+            });
+            saveStoredData('fcn_impact', items);
+            renderImpact();
+            e.target.reset();
+            toggleManageModal();
+        }
+
+        // Render Testimonials
+        function renderTestimonials() {
+            const list = getStoredData('fcn_testimonials', defaultTestimonials);
+            const container = document.getElementById('testimonials-container');
+            container.innerHTML = list.map(t => `
+                <div class="rounded-3xl p-8 border ${t.isPlaceholder ? 'bg-fcn-grey/70 border-dashed border-slate-300' : 'bg-white border-slate-200 shadow-lg'} flex flex-col justify-between relative">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-11 h-11 hex-clip bg-fcn-orange/15 text-fcn-orange flex items-center justify-center">
+                                <i class="fa-solid fa-quote-left"></i>
+                            </div>
+                            ${t.isPlaceholder ? `<span class="px-2.5 py-1 rounded-full bg-amber-100 text-amber-800 text-[10px] font-bold uppercase tracking-wider">Approved Story Placeholder</span>` : `<span class="px-2.5 py-1 rounded-full bg-green-100 text-green-800 text-[10px] font-bold uppercase tracking-wider">Verified FCN Voice</span>`}
+                        </div>
+                        <p class="text-slate-700 text-sm leading-relaxed italic mb-6">"${t.quote}"</p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-200/80">
+                        ${t.photo 
+                            ? `<img src="${t.photo}" alt="${t.name}" class="w-11 h-11 rounded-full object-cover">`
+                            : `<div class="w-11 h-11 rounded-full bg-fcn-navy text-white flex items-center justify-center font-display font-bold text-sm"><i class="fa-solid fa-user"></i></div>`
+                        }
+                        <div>
+                            <p class="font-display font-bold text-sm text-fcn-navy">${t.name}</p>
+                            <p class="text-xs text-slate-500">${t.role}</p>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function handleAddTestimony(e) {
+            e.preventDefault();
+            const list = getStoredData('fcn_testimonials', defaultTestimonials);
+            list.unshift({
+                id: 'test-' + Date.now(),
+                name: document.getElementById('new-test-name').value.trim(),
+                role: 'FCN Community Member (Published with Consent)',
+                quote: document.getElementById('new-test-quote').value.trim(),
+                photo: document.getElementById('new-test-photo').value.trim(),
+                isPlaceholder: false
+            });
+            saveStoredData('fcn_testimonials', list);
+            renderTestimonials();
+            e.target.reset();
+            toggleManageModal();
+        }
+
+        // Render News & Stories
+        function renderStories() {
+            const stories = getStoredData('fcn_stories', defaultStories);
+            const grid = document.getElementById('stories-grid');
+            grid.innerHTML = stories.map((s, idx) => `
+                <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-slate-200/80 flex flex-col group hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="${s.image || 'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80'}" alt="${s.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/800x500/0B1D3A/FFFFFF?text=FCN+Updates'">
+                        <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-fcn-yellow text-fcn-navy font-display font-extrabold text-[11px]">${s.tag}</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <p class="text-xs font-semibold text-slate-400 mb-2"><i class="fa-regular fa-calendar mr-1.5"></i>${s.date}</p>
+                            <h3 class="font-display font-bold text-lg text-fcn-navy group-hover:text-fcn-green transition-colors leading-snug">${s.title}</h3>
+                            <p class="text-slate-600 text-sm mt-2.5 leading-relaxed">${s.summary}</p>
+                        </div>
+                        <button type="button" onclick="readFullStory(${idx})" class="mt-5 inline-flex items-center gap-2 text-xs font-display font-bold text-fcn-navy hover:text-fcn-green">
+                            <span>Read More</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        function readFullStory(idx) {
+            const stories = getStoredData('fcn_stories', defaultStories);
+            const s = stories[idx];
+            if (!s) return;
+            showMessageModal(
+                s.title,
+                `<p class="text-xs font-bold uppercase tracking-wider text-fcn-green">${s.tag} • ${s.date}</p>
+                 <p class="text-slate-700 leading-relaxed">${s.fullText || s.summary}</p>`,
+                'fa-newspaper'
+            );
+        }
+
+        function handleAddStory(e) {
+            e.preventDefault();
+            const stories = getStoredData('fcn_stories', defaultStories);
+            stories.unshift({
+                id: 'story-' + Date.now(),
+                title: document.getElementById('new-story-title').value.trim(),
+                tag: document.getElementById('new-story-tag').value,
+                date: document.getElementById('new-story-date').value.trim(),
+                image: document.getElementById('new-story-img').value.trim(),
+                summary: document.getElementById('new-story-desc').value.trim(),
+                fullText: document.getElementById('new-story-desc').value.trim()
+            });
+            saveStoredData('fcn_stories', stories);
+            renderStories();
+            e.target.reset();
+            toggleManageModal();
+        }
+
+        // Gateway URL Configuration Saver
+        function handleSaveGateways(e) {
+            e.preventDefault();
+            const saUrl = document.getElementById('cfg-sa-gateway').value.trim();
+            const intlUrl = document.getElementById('cfg-intl-gateway').value.trim();
+            saveStoredData('fcn_gateways', { saUrl, intlUrl });
+            toggleManageModal();
+            showMessageModal('Payment Gateway Links Updated', '<p>Your authorised donation checkout URLs have been saved.</p>', 'fa-check');
+        }
+
+        // Content Studio Modal Controls
+        function toggleManageModal(initialTab = 'partners') {
+            const modal = document.getElementById('manage-modal');
+            const isHidden = modal.classList.contains('hidden');
+            if (isHidden) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+                switchStudioTab(initialTab);
+                const gateways = getStoredData('fcn_gateways', {});
+                document.getElementById('cfg-sa-gateway').value = gateways.saUrl || '';
+                document.getElementById('cfg-intl-gateway').value = gateways.intlUrl || '';
+            } else {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+        }
+
+        function switchStudioTab(tabName) {
+            document.querySelectorAll('.studio-panel').forEach(p => p.classList.add('hidden'));
+            document.querySelectorAll('.studio-tab').forEach(t => {
+                t.className = "studio-tab px-4 py-2 rounded-xl text-xs font-bold bg-fcn-grey text-fcn-navy";
+            });
+            document.getElementById(`studio-panel-${tabName}`).classList.remove('hidden');
+            document.getElementById(`studio-tab-${tabName}`).className = "studio-tab px-4 py-2 rounded-xl text-xs font-bold bg-fcn-navy text-white";
+        }
+
+        // Initial Render on Page Load
+        window.addEventListener('DOMContentLoaded', () => {
+            renderPartners();
+            renderImpact();
+            renderTestimonials();
+            renderStories();
+        });
+    </script>
+</body>
+</html>
+
+
+
